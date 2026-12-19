@@ -1,0 +1,15 @@
+{
+  "name": "the-wirepress",
+  "private": true,
+  "type": "module",
+  "version": "1.0.0",
+  "license": "MIT",
+  "engines": {"node": ">=22.18"},
+  "scripts": {
+    "test": "node --test",
+    "refresh": "node scripts/refresh.mjs",
+    "stream": "node scripts/stream.mjs",
+    "desk": "node scripts/desk.mjs",
+    "start": "node scripts/server.mjs"
+  }
+}
