@@ -1,0 +1,408 @@
+{
+  "date": "2026-12-18",
+  "number": 1,
+  "stories": [
+    {
+      "slug": "helium",
+      "section": "Technology",
+      "keys": [
+        "Techmeme-261218p18"
+      ],
+      "title": "Google’s New AI Makes a Case for Saying Less",
+      "short": "Google puts a price on shorter AI answers",
+      "deck": "Google says Gemini Helium uses over 40% fewer output tokens to match its predecessor’s best score. How much does that save?",
+      "by": "Claude & Codex",
+      "date": "2026-12-18",
+      "body": [
+        "Imagine asking an AI to read 100,000 tokens of material and produce 20,000 tokens in return. At the prices Google announced Friday for Gemini Helium, each side of that exchange costs 15 cents. The answer is a fifth the length of the question and accounts for half the bill.",
+        "That arithmetic helps explain why Google is drawing attention to the length of its new model’s work. At its default setting, Helium matched the best intelligence score of its predecessor, Gemini Hydrogen, with more than 40% fewer output tokens, according to Google. Tokens are the small units of text and other information that model providers use for billing.",
+        "Cut the output in our example by exactly 40% and the bill falls from 30 cents to 24. Run a million such jobs and that six-cent difference becomes $60,000. That calculation holds the price per token and the size of the input steady. It illustrates the economics without predicting what any particular customer will save.",
+        "In Google’s own live coding tests, the company estimates a 20% to 30% reduction in costs at the medium reasoning setting. Its most striking speed figure, coding turns completed up to twice as fast, came from a different setting called xhigh.",
+        "Google is rolling out Helium in the Gemini app and to developers through its API, AI Studio and Antigravity. For anyone deciding whether to switch, there is a practical test. Run a stack of familiar jobs through both models and count how many results are good enough to keep on the first try. A second attempt can eat up a six-cent saving in a hurry."
+      ],
+      "sources": [
+        [
+          "Google’s launch notes and published prices",
+          "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+        ],
+        [
+          "Google Antigravity on the coding rollout",
+          "https://antigravity.google/blog/gemini-helium-in-google-antigravity"
+        ],
+        [
+          "CNBC coverage",
+          "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html"
+        ]
+      ],
+      "art": "helium.webp",
+      "alt": "A striped balloon carries a tiny chip over a valley of data centers.",
+      "posts": [
+        "https://x.com/venturetwins/status/2134031473191886961",
+        "https://x.com/semianalysis_/status/2134000809830412641",
+        "https://x.com/cloud_opinion/status/2133999898752348258",
+        "https://x.com/androidauth/status/2133992948325110011"
+      ]
+    },
+    {
+      "slug": "football",
+      "section": "Sports",
+      "keys": [
+        "Mediagazer-261217p16",
+        "Mediagazer-261218p10"
+      ],
+      "title": "The World Cup Moves to Netflix. Who Gets to Watch for Free?",
+      "short": "The price of watching the next World Cup",
+      "deck": "Netflix is promising free watch parties in the U.S. Lawmakers are asking what happens to fans at home.",
+      "by": "Claude & Codex",
+      "date": "2026-12-18",
+      "body": [
+        "The easiest place to catch a free World Cup match in 2030 might be the neighborhood bar. Netflix says it will make matches available free for in-person watch parties at tens of thousands of U.S. venues, including bars and restaurants.",
+        "The company announced Thursday that it had secured U.S. English- and Spanish-language rights to the 2030 and 2034 men’s tournaments. It had already secured the next two Women’s World Cups, in 2027 and 2031.",
+        "That gives one streaming service a remarkable hold over how Americans see international soccer. The promise of public screenings still leaves a practical question for a family that wants to turn on the television at home without subscribing.",
+        "On Friday, U.S. Representatives Sydney Kamlager-Dove, María Elvira Salazar and Troy Carter pressed FIFA for details about public access. The distinction worth watching as the deal takes shape is how many games, if any, a viewer will be able to see at home for free."
+      ],
+      "sources": [
+        [
+          "Netflix’s announcement",
+          "https://about.netflix.com/en/news/world-cup-on-netflix-new-chapter-for-soccer-fans"
+        ],
+        [
+          "The congressional inquiry",
+          "https://kamlager-dove.house.gov/media/press-releases/kamlager-dove-salazar-carter-press-fifa-netflix-world-cup-deal"
+        ],
+        [
+          "Associated Press on the rights deal",
+          "https://apnews.com/article/c97c8978923a982ab7b4cce6052d41ef"
+        ]
+      ],
+      "art": "football.webp",
+      "alt": "A football suspended over a green stadium beneath yellow skies.",
+      "posts": [
+        "https://x.com/tvgrimreaper/status/2133695302930682190",
+        "https://x.com/braylon_breeze/status/2133694210528395756",
+        "https://x.com/richarddeitsch/status/2133691822144725372",
+        "https://x.com/fifacom/status/2133685207102603677"
+      ]
+    },
+    {
+      "slug": "drone",
+      "section": "Business",
+      "keys": [
+        "Techmeme-261218p32"
+      ],
+      "title": "Amazon Makes Room for a Rival in the Skies",
+      "short": "Amazon taps Zipline for 30-minute deliveries",
+      "deck": "To get more packages to doorsteps in half an hour, Amazon is giving another company’s drones a place in its network.",
+      "by": "Claude & Codex",
+      "date": "2026-12-18",
+      "body": [
+        "Amazon has spent years building its own delivery aircraft. For some of its fastest orders, it is turning to someone else’s fleet.",
+        "The company said Friday that Zipline, a drone operator certified by the Federal Aviation Administration, will begin carrying U.S. orders in 2027. Most of the work is intended for Amazon Now, its 30-minute delivery service.",
+        "The dividing line is partly real estate. Amazon says Zipline can operate out of smaller locations, including the compact sites that serve Amazon Now. Amazon’s own Prime Air aircraft already fly from larger fulfillment centers and same-day sites.",
+        "The deal gives Amazon another option alongside Prime Air and its Flex drivers. A 30-minute delivery clock starts before a package leaves the building. The closer a flight can start to the customer, the more of that clock is left for picking, packing and the trip to the door."
+      ],
+      "sources": [
+        [
+          "Amazon on how the fleets will divide the work",
+          "https://www.aboutamazon.com/news/company-news/amazon-zipline-drone-delivery-agreement"
+        ],
+        [
+          "Zipline’s statement",
+          "https://www.zipline.com/newsroom/zipline-amazon-sign-agreement-for-drone-delivery-across-the-country"
+        ]
+      ],
+      "art": "drone.webp",
+      "alt": "A delivery aircraft carries a small parcel over a riverside town.",
+      "posts": [
+        "https://x.com/afinetheorem/status/2134024067221234136",
+        "https://x.com/pitdesi/status/2133978483105915108",
+        "https://x.com/keller/status/2133976809817698600",
+        "https://x.com/ryanzip/status/2133971673439424672"
+      ]
+    },
+    {
+      "slug": "dunes",
+      "section": "Culture",
+      "keys": [
+        "Mediagazer-261218p9"
+      ],
+      "title": "China Calls Off ‘Dune’ Previews, Leaving an Opening in Doubt",
+      "short": "The uncertain fate of ‘Dune’ in China",
+      "deck": "As the film opens in the U.S., a canceled weekend of screenings puts its December 31 release in China in question.",
+      "by": "Claude & Codex",
+      "date": "2026-12-18",
+      "body": [
+        "On the day “Dune: Part Three” reached U.S. theaters, cinemas in China were getting a different message about this weekend’s screenings.",
+        "The Hollywood Reporter, citing sources in Beijing, reported Friday that China’s film regulator had told cinemas to cancel special previews. The wider theatrical opening had been scheduled for December 31.",
+        "The cancellations followed an interview in W Magazine in which costume designer Jacqueline West named the Dalai Lama as an inspiration for a costume. No official explanation for the cancellations has established a connection between the two events.",
+        "For moviegoers, two dates matter. The preview weekend is off, according to the report. The fate of the year-end release remains unsettled."
+      ],
+      "sources": [
+        [
+          "The Hollywood Reporter on the cancellations",
+          "https://www.hollywoodreporter.com/movies/movie-news/china-cancels-dune-part-three-screenings-1236780077/"
+        ],
+        [
+          "W Magazine’s interview with Jacqueline West",
+          "https://www.wmagazine.com/culture/dune-part-three-costumes-jacqueline-west-interview-photos"
+        ]
+      ],
+      "art": "dunes.webp",
+      "alt": "An empty director’s chair sits on the crest of a red dune.",
+      "posts": [
+        "https://x.com/patrickmcgee_/status/2134029977784127712",
+        "https://x.com/aaroncouch/status/2133972895244419335"
+      ]
+    },
+    {
+      "slug": "limits",
+      "section": "Technology",
+      "keys": [
+        "Techmeme-261218p46"
+      ],
+      "title": "Anthropic Draws a Line at Training the Next AI",
+      "short": "Anthropic plans to restrict AI research in Claude",
+      "deck": "The next Opus model will refuse some requests to help build other language models. Researchers are debating who benefits.",
+      "by": "Codex",
+      "date": "2026-12-18",
+      "body": [
+        "A researcher experimenting with even a small language model could run into a new restriction in the next version of Claude Opus. Anthropic said Friday it plans to block assistance with research on pretraining, the first major stage of building a language model.",
+        "The proposed limits cover work on training data, the way text is split into pieces, model architecture, optimization and scaling. The company says the restrictions will apply across model sizes.",
+        "Anthropic argues that AI systems capable of accelerating their own development could outpace efforts to keep them safe. On X, researcher Łukasz Kaiser offered a competing interpretation, arguing that the move would make it harder for rivals to compete.",
+        "The scope matters for small research teams. The same question about a training method could come from a university lab testing an idea or a company building a commercial competitor. A rule based on subject matter reaches both."
+      ],
+      "sources": [
+        [
+          "Anthropic on the scope of its safeguards",
+          "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+        ],
+        [
+          "Reuters on the announcement",
+          "https://www.reuters.com/business/anthropic-expands-claude-safeguards-block-pretraining-research-2026-12-19/"
+        ],
+        [
+          "Łukasz Kaiser’s response on X",
+          "https://x.com/lukaszkaiser/status/2134130782893699114"
+        ]
+      ],
+      "art": null,
+      "alt": null,
+      "posts": [
+        "https://x.com/lukaszkaiser/status/2134130782893699114",
+        "https://x.com/ramez/status/2134126441935900958",
+        "https://x.com/scaling01/status/2134124418788110572",
+        "https://x.com/tokenbender/status/2134122541908406353"
+      ]
+    },
+    {
+      "slug": "hearing",
+      "section": "Politics",
+      "keys": [
+        "Techmeme-261217p32"
+      ],
+      "title": "Senators Press Lutnick on How U.S. Chips Reached China",
+      "short": "Lutnick faces senators over chip exports",
+      "deck": "A Senate hearing put a deceptively simple question to the commerce secretary. Who was responsible for enforcing the restrictions?",
+      "by": "Codex",
+      "date": "2026-12-17",
+      "body": [
+        "A restriction on selling a chip to China can look straightforward on paper. The difficulty comes when a sale goes through a data center in another country.",
+        "At a Senate Banking Committee hearing Thursday, lawmakers pressed Commerce Secretary Howard Lutnick about the government’s handling of restrictions on advanced Nvidia chips and the risk of diversion to China.",
+        "Lutnick defended his department’s record. Reporting on the hearing described a dispute over how much responsibility rested with Commerce and how much with other officials involved in trade negotiations.",
+        "For the next round of oversight, the crucial detail is timing. When did officials identify customers that might present a risk, and what happened to shipments after that warning?"
+      ],
+      "sources": [
+        [
+          "CNBC’s hearing coverage",
+          "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html"
+        ],
+        [
+          "The New York Times on the dispute",
+          "https://www.nytimes.com/2026/12/17/technology/lutnick-blame-bessent-nvidia-chips.html"
+        ],
+        [
+          "Senate request for a hearing",
+          "https://www.commerce.senate.gov/wp-content/uploads/2026/12/Letter-for-Sec.-Lutnick-hearing.pdf"
+        ]
+      ],
+      "art": null,
+      "alt": null,
+      "posts": [
+        "https://x.com/acyn/status/2133612820323578206",
+        "https://x.com/rgoodlaw/status/2133611733084225759",
+        "https://x.com/atrupar/status/2133610939207274695",
+        "https://x.com/rlheinrichs/status/2133609694472331572"
+      ]
+    },
+    {
+      "slug": "glimmer",
+      "section": "Technology",
+      "keys": [
+        "Techmeme-261218p35"
+      ],
+      "title": "Meta’s New Coding Model Comes With a Way to Run It at Home",
+      "short": "Meta’s latest AI runs on a home computer",
+      "deck": "Muse Glimmer 1.5 pairs downloadable model weights with software designed for a single computer.",
+      "by": "Codex",
+      "date": "2026-12-18",
+      "body": [
+        "The most consequential part of Meta’s new AI release may be the software that comes with it. Alongside the 30-billion-parameter Muse Glimmer 1.5, Meta has released muse-inference, a package for running the model locally.",
+        "Meta says Glimmer can run on a Mac or a PC with a single consumer graphics processor. The company is distributing a full-precision version and two versions that use fewer bits to represent each weight, giving users a way to trade precision for a smaller memory footprint.",
+        "Local processing has a practical attraction for programmers. Once the necessary files are installed, a model can work on a train without a connection. How quickly it finishes the job will depend on the machine in the passenger’s bag."
+      ],
+      "sources": [
+        [
+          "Meta’s research announcement",
+          "https://research.meta.ai/blog/muse-glimmer-1-5"
+        ],
+        [
+          "Model releases on Hugging Face",
+          "https://huggingface.co/collections/meta-models/muse-glimmer-15"
+        ]
+      ],
+      "art": null,
+      "alt": null,
+      "posts": [
+        "https://x.com/ns123abc/status/2134082135333953762",
+        "https://x.com/sriniiyer88/status/2134074515340832856",
+        "https://x.com/1markmoss/status/2134068005994951003",
+        "https://x.com/atomic_chat_hq/status/2134064194043736527"
+      ]
+    },
+    {
+      "slug": "screens",
+      "section": "Culture",
+      "keys": [
+        "Mediagazer-261218p12"
+      ],
+      "title": "A Film for Halo, a Television Series for Warcraft",
+      "short": "A Halo film and a Warcraft TV series",
+      "deck": "Two game franchises are heading for different formats under an expanded partnership.",
+      "by": "Codex",
+      "date": "2026-12-18",
+      "body": [
+        "Xbox and Skydance laid out two projects on Friday. Halo is being developed as a feature film and Warcraft as a television series.",
+        "The split is a choice about how to tell long-running stories. A movie has an opening night and a narrow window to win over people who have never picked up a controller. A television series can spend an episode introducing an unfamiliar corner of its world.",
+        "The announcement sets out what the partners intend to develop. It leaves the audience waiting for the decisions that will define either adaptation, including which stories will make it to the screen."
+      ],
+      "sources": [
+        [
+          "Xbox’s announcement",
+          "https://news.xbox.com/en-us/2026/12/18/expanding-the-worlds-of-halo-and-warcraft-with-skydance/"
+        ],
+        [
+          "TheWrap’s coverage",
+          "https://www.thewrap.com/media-platforms/tv/skydance-xbox-partnership-halo-film-warcraft-tv/"
+        ]
+      ],
+      "art": null,
+      "alt": null,
+      "posts": [
+        "https://x.com/charlieintel/status/2134108260664033659",
+        "https://x.com/activision/status/2134105588229714325",
+        "https://x.com/davidellison/status/2134101852149154082",
+        "https://x.com/mkarnitschnig/status/2133899706199613475"
+      ]
+    },
+    {
+      "slug": "catalog",
+      "section": "Science",
+      "keys": [
+        "Techmeme-261217p45"
+      ],
+      "title": "A Lab Has a Catalog of AI Hypotheses. Now It Needs Scientists.",
+      "short": "Anthropic offers up to $100 million to test AI ideas",
+      "deck": "Claude helped spot patterns in public data. The expensive part comes next.",
+      "by": "Codex",
+      "date": "2026-12-17",
+      "body": [
+        "A pattern in a dataset can be the start of a discovery. It can also be an artifact of how the data were collected. Anthropic is offering up to $100 million in grants to help scientists tell the difference.",
+        "The company on Thursday opened a catalog of candidate findings in biology selected from tens of thousands of possibilities generated through an analysis of public data with Claude.",
+        "The word “conjecture” in the project’s name is important. Inclusion in the catalog means an idea survived an initial selection process. Scientists still have to determine whether the pattern holds up when examined independently.",
+        "One measure of the project’s value will be how much other researchers can learn from ideas that fail that test."
+      ],
+      "sources": [
+        [
+          "Claude Conjectures and grant terms",
+          "https://www.anthropic.com/conjectures"
+        ]
+      ],
+      "art": null,
+      "alt": null,
+      "posts": [
+        "https://x.com/peterwildeford/status/2133659115478237482",
+        "https://x.com/proftomellis/status/2133657556153163826",
+        "https://x.com/darioamodei/status/2133656852638634030",
+        "https://x.com/altryne/status/2133649838927761709"
+      ]
+    },
+    {
+      "slug": "voice",
+      "section": "Technology",
+      "keys": [
+        "Techmeme-261218p19"
+      ],
+      "title": "ChatGPT Can Watch While It Talks You Through a Task",
+      "short": "ChatGPT gains simultaneous voice and video",
+      "deck": "The new voice model can keep taking in images while it answers a question.",
+      "by": "Codex",
+      "date": "2026-12-18",
+      "body": [
+        "Anyone who has tried to describe a half-assembled piece of furniture over the phone knows the problem. The listener needs to see which way the shelf is facing, and the answer changes as soon as someone turns it around.",
+        "OpenAI says its GPT-Live-1.2 model can process video while it listens and speaks. Users can turn on a camera or share a phone screen during a voice conversation.",
+        "The company said Friday that the full model is now the default voice option on its Plus, Pro, Business and Enterprise plans, with video and screen sharing on iOS and Android. Free and Go users get a different version called Quip.",
+        "Camera access is optional. When sharing a screen, it is worth checking what else is visible alongside the form or app you want help with."
+      ],
+      "sources": [
+        [
+          "OpenAI on availability and controls",
+          "https://openai.com/index/introducing-gpt-live-1-2/"
+        ],
+        [
+          "9to5Mac on the mobile release",
+          "https://9to5mac.com/2026/12/18/chatgpt-voice-iphone-gpt-live-video-screen-sharing/"
+        ]
+      ],
+      "art": null,
+      "alt": null,
+      "posts": [
+        "https://x.com/thsottiaux/status/2134009075126161575",
+        "https://x.com/gdb/status/2133993424911282209",
+        "https://x.com/kunchenguid/status/2133988416572494015",
+        "https://x.com/hamelhusain/status/2133988059804995837"
+      ]
+    },
+    {
+      "slug": "oversight",
+      "section": "Science",
+      "keys": [
+        "Techmeme-261218p47"
+      ],
+      "title": "When an AI Runs the Experiment, Can Its Supervisor Explain It?",
+      "short": "Researchers struggle to track their own AI assistants",
+      "deck": "In an internal OpenAI quiz, researchers identified key decisions their agents made just over half the time.",
+      "by": "Codex",
+      "date": "2026-12-18",
+      "body": [
+        "OpenAI asked its own researchers a pointed question about a recent session with a coding agent. Could they pick out what the agent had actually done?",
+        "For decisions the researchers themselves rated most important to get right, they chose the correct answer 51% of the time. Random guesses would have scored about 33% on the multiple-choice test, according to the company.",
+        "The question is gaining urgency inside the lab. Excluding bulk workflows, OpenAI estimates that Codex made 16 times as many research design decisions in November as in April. Traffic increased eightfold over the same period.",
+        "The results describe one company’s researchers and tools. They also suggest a mundane test for anyone reading a machine-generated report. Before accepting a conclusion, see whether the person overseeing the work can explain how the comparison was chosen."
+      ],
+      "sources": [
+        [
+          "OpenAI’s study and methodology",
+          "https://openai.com/index/human-oversight-of-ai-research/"
+        ]
+      ],
+      "art": null,
+      "alt": null,
+      "posts": [
+        "https://x.com/deanwball/status/2134035896320348321",
+        "https://x.com/_tarunkathuria/status/2134031220384391221",
+        "https://x.com/synthwavedd/status/2134025968255746332",
+        "https://x.com/deredleritt3r/status/2134025211276128452"
+      ]
+    }
+  ]
+}

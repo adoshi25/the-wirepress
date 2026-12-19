@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#fcfaf5">
+<meta name="description" content="The Wirepress is an independent, open-source newspaper. Read original editions and follow the past 48 hours of public conversations on X.">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>The Wirepress</title>
+<link rel="icon" href="assets/mark.svg">
+<link rel="preload" href="assets/fraktur.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="paper.css">
+<script src="paper.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the stories</a>
+<header>
+  <div class="mast">
+    <div class="date" id="date"></div>
+    <a class="logo" href="#home">The Wirepress</a>
+    <div class="tools">
+      <button data-act="search" title="Search" aria-label="Search stories"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7.4"/><path d="m15.5 15.5 6 6"/></svg></button>
+      <a href="#saved" title="Saved stories" aria-label="Saved stories"><svg viewBox="0 0 24 24"><path d="M5 3h14v18l-7-5-7 5Z"/></svg></a>
+      <a class="source" href="https://github.com/adoshi25/the-wirepress" target="_blank" rel="noopener">Open source <span>↗</span></a>
+    </div>
+  </div>
+  <nav aria-label="Newspaper sections">
+    <a href="#home">Front Page</a>
+    <a href="#latest"><i></i>Latest</a>
+    <a href="#technology">Technology</a><a href="#business">Business</a><a href="#politics">Politics</a><a href="#science">Science</a><a href="#culture">Culture</a><a href="#sports">Sports</a>
+    <a href="#about">Our Newsroom</a>
+  </nav>
+</header>
+<main id="main" tabindex="-1"><p class="empty">Opening the edition…</p><noscript>Enable JavaScript to read this edition or open the <a href="edition.json">text edition</a>.</noscript></main>
+<footer><a class="logo" href="#home">The Wirepress</a><a href="#about">How we report</a><a href="#latest">Latest on X</a><a href="https://github.com/adoshi25/the-wirepress/issues" target="_blank" rel="noopener">Corrections ↗</a><a href="https://github.com/adoshi25/the-wirepress" target="_blank" rel="noopener">GitHub ↗</a></footer>
+<dialog id="search"><div class="row"><label for="query">Search the paper</label><button data-act="close" aria-label="Close search">×</button></div><input id="query" type="search" autocomplete="off" placeholder="Story, section or topic…"><section id="results"></section></dialog>
+<div id="notice" role="status"></div>
+</body></html>
