@@ -1,0 +1,38 @@
+name: Research a story with Grok
+on:
+  workflow_dispatch:
+    inputs:
+      key:
+        description: 'Optional story key from wire.json'
+        required: false
+        type: string
+permissions:
+  contents: read
+jobs:
+  research:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: node scripts/refresh.mjs --previous-site
+      - name: Check the news tip and collect cited notes
+        env:
+          KEY: ${{ inputs.key }}
+          XAI_API_KEY: ${{ secrets.XAI_API_KEY }}
+        run: |
+          if [ -n "$KEY" ]; then
+            node scripts/desk.mjs --research-only --key "$KEY"
+          else
+            node scripts/desk.mjs --research-only
+          fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: public-research-notes
+          path: drafts/research.json
+          retention-days: 1

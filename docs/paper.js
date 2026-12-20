@@ -42,7 +42,7 @@ function status(){
 function ticker(items) {
   const top=latest(items)[0]
   if (!top) return `<div class="ticker">${esc(status())} · No posts in the last 48 hours</div>`
-  return `<div class="ticker"><a class="flash" href="#latest"><i></i>Latest on ${xmark}</a><span class="stamp" title="${esc(time(top.latest))}">${age(top.latest)}</span><a class="update" href="#wire/${esc(top.key)}">${esc(headline(top))}</a><a class="arrow" href="#latest">All updates <span>→</span></a></div>`
+  return `<div class="ticker"><a class="flash" href="#latest"><i></i>Latest on ${xmark}</a><span class="stamp" title="${esc(time(top.latest))}">${age(top.latest)}</span><a class="update" href="#wire/${esc(top.key)}">${esc(headline(top))}</a><a class="arrow" href="#latest"><span class="checked">${wire.checked?'Checked '+esc(age(wire.checked)):''}</span> All updates <span>→</span></a></div>`
 }
 function sidebar(items) {
   const measured=items.filter(i=>i.measured)
@@ -112,11 +112,11 @@ function reader(s) {
 }
 function about(){
   return `<section class="inside about"><h1>Our Newsroom</h1><p class="dek">The Wirepress is an open-source, AI-written newspaper. Each story starts with a question raised by a public conversation.</p>
-  <h2>Where the posts come from</h2><p>The X Wire follows article discussions indexed by <a href="https://www.techmeme.com/">Techmeme</a> and <a href="https://mediagazer.com/">Mediagazer</a>. The sample leans toward technology and media. It covers neither every post nor every community on X. Follow the links to see the original posts in context.</p>
+  <h2>Where the posts come from</h2><p>The X Wire follows publisher posts and article discussions collected from <a href="https://www.techmeme.com/">Techmeme</a> and <a href="https://mediagazer.com/">Mediagazer</a>. The sample leans toward technology and media. It covers neither every post nor every community on X. Follow the links to see the original posts in context.</p>
   <h2>What’s fresh, and what’s popular?</h2><p>The wire checks a rolling 48 hours. Each post’s X identifier gives its publication time. Latest uses the newest linked post. Most discussed counts each account once per story, even if it posted repeatedly. When direct X metrics are available, Viral weighs reposts, quotes, replies and likes and gives recent activity more weight. Neither ranking establishes that a claim is true.</p>
   <p>The public site requests a fresh collection every five minutes. Scheduling, indexing and network delays can make updates arrive later. This page checks for changes every 30 seconds. <b>${esc(status())}.</b></p>
-  <h2>Who writes the stories?</h2><p>The front page is an edited edition, separate from the rolling list of links. Claude drafted the first four features from source notes. Codex edited them, checked claims against published sources and wrote the remaining articles. The illustrations are AI-generated. This is an independent project with no affiliation to X, the model providers or any other newspaper.</p>
-  <p>The open-source newsroom also supports Grok for research. Bylines reflect the tools used on each piece. No story in the first edition used Grok.</p>
+  <h2>Who writes the stories?</h2><p>The front page is an edited edition, separate from the rolling list of links. Claude drafts features from reporting notes. Codex reviews the drafts against published sources and writes additional pieces. The illustrations are AI-generated. This is an independent project with no affiliation to X, the model providers or any other newspaper.</p>
+  <p>The open-source newsroom also supports Grok for research. Bylines reflect the tools used on each piece. Grok is credited only when it contributed research.</p>
   <h2>Join the project</h2><p>Saved stories stay in this browser. You can <a href="https://github.com/adoshi25/the-wirepress">inspect the code</a>, fork the paper, or <a href="https://github.com/adoshi25/the-wirepress/issues">send us a correction</a> with a link to the article and supporting evidence.</p></section>`
 }
 function render(){
@@ -150,6 +150,7 @@ function note(text) {
   timer=setTimeout(()=>n.textContent='',3000)
 }
 document.addEventListener('click',async e=>{
+  if(e.target.closest('.skip')) { e.preventDefault();$('#main').focus();return }
   if (e.target.closest('#results a')) $('#search').close()
   const b=e.target.closest('[data-act]')
   if (!b || !ed) return
@@ -183,6 +184,14 @@ async function update(manual=false){
   const before=wire.checked
   try {
     const data=await load('wire.json?t='+Math.floor(Date.now()/30000))
+    if(ed && data.checked>before) {
+      const next=await load('edition.json?t='+data.checked).catch(()=>null)
+      if(next?.number>ed.number) {
+        ed=next
+        masthead()
+        if(route()==='home')render()
+      }
+    }
     if(!Array.isArray(data.items))throw Error()
     if(data.checked>=wire.checked)wire=data
     offline=false
@@ -196,9 +205,14 @@ async function update(manual=false){
 async function boot(){
   const [edition]=await Promise.all([load('edition.json'),update()])
   ed=edition
-  $('#date').innerHTML=`<strong>${day(ed.date)}</strong><span>Vol. I &nbsp; · &nbsp; No. ${String(ed.number).padStart(2,'0')}</span>`
+  masthead()
   render()
-  setInterval(()=>{if(!document.hidden)update()},30000)
+  const poll=async()=>{if(!document.hidden)await update();setTimeout(poll,wire.sources?.includes('X stream')?5000:30000)}
+  setTimeout(poll,wire.sources?.includes('X stream')?5000:30000)
   document.addEventListener('visibilitychange',()=>{if(!document.hidden)update()})
 }
 boot().catch(()=>$('#main').innerHTML='<p class="empty">Could not load this edition. <a href="./">Try again</a></p>')
+
+function masthead(){
+  $('#date').innerHTML='<strong>'+day(ed.date)+'</strong><span>Vol. I &nbsp; · &nbsp; No. '+String(ed.number).padStart(2,'0')+'</span>'
+}

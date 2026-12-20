@@ -1,3 +1,5 @@
+import {execFile} from 'node:child_process'
+import {promisify} from 'node:util'
 import {readFile,writeFile,rename} from 'node:fs/promises'
 import {indexItems, rank, searchX} from './wire.mjs'
 const target = 'docs/wire.json'
@@ -22,9 +24,16 @@ async function readIndex(name, file, url) {
   let html
   if (snapshots) html=await readFile(snapshots+'/'+file+'.html','utf8')
   else {
-    const res=await fetch(url,{headers:{'User-Agent':'Wirepress/1.0 (+https://github.com/adoshi25/the-wirepress)'},signal:AbortSignal.timeout(20000)})
-    if (!res.ok) throw new Error(name+' HTTP '+res.status)
-    html=await res.text()
+    const ua='Wirepress/1.0 (+https://github.com/adoshi25/the-wirepress)'
+    if (process.env.HTTPS_PROXY && !process.env.GITHUB_ACTIONS) {
+      // Support Macs where the system TLS trust store or proxy differs from Node's.
+      const {stdout}=await promisify(execFile)('curl',['-q','-fsSL','--max-time','25','--user-agent',ua,url],{maxBuffer:4000000})
+      html=stdout
+    } else {
+      const res=await fetch(url,{headers:{'User-Agent':ua},signal:AbortSignal.timeout(20000)})
+      if (!res.ok) throw new Error(name+' HTTP '+res.status)
+      html=await res.text()
+    }
   }
   const items=indexItems(html,name)
   if (!items.length) throw new Error('No discussions from '+name)

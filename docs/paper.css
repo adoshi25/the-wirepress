@@ -176,3 +176,7 @@ dialog input{display:block;width:100%;padding:13px;border:1px solid #aaa;backgro
   .copy p,.about p{font-size:18px}.copy{margin-top:24px}.back{margin-bottom:25px}footer{gap:15px;margin-top:32px}footer .logo{flex-basis:100%}
 }
 @media print{.tools,nav,footer,.save,.share,.back,.read,.ticker,aside,#notice{display:none}.cover{display:block}body{width:100%}.mast{display:flex;justify-content:space-between}.reader,.copy{margin:18px auto}.copy p{font-size:12pt}figure{break-inside:avoid}.reader img{max-height:32vh;object-fit:contain}}
+
+.ticker .checked{font:400 11px var(--sans);color:#65655f;margin-right:9px;padding-right:15px;border-right:1px solid var(--light)}
+li a{-webkit-line-clamp:3}
+@media(max-width:900px){.ticker .checked{display:none}}

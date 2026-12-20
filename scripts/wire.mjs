@@ -37,6 +37,9 @@ export function indexItems(html, source) {
     const row = section.match(/<SPAN CLASS="drhed">(?:Twitter|X):<\/SPAN>(?:&nbsp;|\s)*<span class="bls">([\s\S]*?)<\/span>/i)
     const links = row?.[1] || section.split(/<DIV CLASS="(?:dlq|mlinks|minor|footer)|<H2[ >]/i)[0]
     const posts = []
+    // A publisher's own dated X link can be the first public signal of a story.
+    const publisher = section.match(/twurl="https?:\/\/(?:x|twitter)\.com\/(\w{1,15})\/status\/(\d{17,20})"/i)
+    if (publisher) posts.push({user:publisher[1],id:publisher[2]})
     for (const [,user,id] of links.matchAll(/HREF="https?:\/\/(?:www\.)?(?:x|twitter)\.com\/(\w{1,15})\/status\/(\d{17,20})/gi)) {
       if (!posts.some(p=>p.id===id)) posts.push({id,user})
     }

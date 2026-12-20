@@ -1,7 +1,53 @@
 {
-  "date": "2026-12-18",
-  "number": 1,
+  "date": "2026-12-19",
+  "number": 2,
   "stories": [
+    {
+      "slug": "one-fair-price",
+      "title": "One Apple, Two Prices. Who Gets the Better Deal?",
+      "short": "New York’s veto on personalized prices",
+      "deck": "New York’s governor vetoed a bill that would have stopped sellers from using personal data to set different prices for the same purchase.",
+      "body": [
+        "Imagine two neighbors ordering an apple from the same store at the same time. They pick the same variety, the same weight and the same delivery slot. At checkout, one sees a higher price because of what the seller knows about that shopper.",
+        "The price difference in this example has a name, surveillance pricing. On Saturday, New York Governor Kathy Hochul vetoed a statewide measure aimed at banning the practice, Bloomberg Government reported.",
+        "The One Fair Price Act passed the state legislature in June. At issue was how far its protections should reach. A draft revision proposed by the governor would have covered physical goods while leaving out services such as hotel stays and taxi rides, according to The Washington Post.",
+        "That distinction would matter to our neighbors. Under the draft, a rule covering the apple might have done little for two people booking a room in the same hotel.",
+        "New York City has been moving on a separate track. The mayor’s office celebrated the city’s own measure on December 14. The governor’s veto concerned the statewide bill, a distinction that helps explain why New Yorkers could read about a ban and a veto in the same week."
+      ],
+      "section": "Politics",
+      "keys": [
+        "Techmeme-261220p1"
+      ],
+      "date": "2026-12-19",
+      "by": "Claude & Codex",
+      "sources": [
+        [
+          "Bloomberg Government on the veto",
+          "https://news.bgov.com/bloomberg-government-news/hochul-vetoes-ban-on-surveillance-pricing-for-new-york-companies"
+        ],
+        [
+          "Spectrum NY1’s report",
+          "https://spectrumlocalnews.com/nys/central-ny/politics/2026/12/19/hochul-vetoing-surveillance-pricing-bill"
+        ],
+        [
+          "The Washington Post on draft changes",
+          "https://www.washingtonpost.com/business/2026/12/19/ny-governor-veto-nations-strictest-ban-algorithmic-pricing/"
+        ],
+        [
+          "New York City’s announcement",
+          "https://www.nyc.gov/mayors-office/news/2026/12/mayor-mamdani-celebrates-landmark-law-banning-surveillance-prici"
+        ]
+      ],
+      "posts": [
+        "https://x.com/Techmeme/status/2134526922881388704",
+        "https://x.com/hellodcwp/status/2134348056594128929",
+        "https://x.com/ddayen/status/2134340935752556939",
+        "https://x.com/econliberties/status/2134332920055689291",
+        "https://x.com/bern_hogan/status/2134330393906016718"
+      ],
+      "art": "pricing.webp",
+      "alt": "A giant red apple with a barcode tag rises over New York Harbor."
+    },
     {
       "slug": "helium",
       "section": "Technology",
@@ -343,7 +389,7 @@
         "Techmeme-261218p19"
       ],
       "title": "ChatGPT Can Watch While It Talks You Through a Task",
-      "short": "ChatGPT gains simultaneous voice and video",
+      "short": "ChatGPT can see while it speaks",
       "deck": "The new voice model can keep taking in images while it answers a question.",
       "by": "Codex",
       "date": "2026-12-18",
