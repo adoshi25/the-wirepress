@@ -17,6 +17,11 @@ test('one account gets one vote per story, repeated and tracked links collapse',
   assert.equal(cleanUrl('javascript:alert(1)'),undefined)
   assert.equal(cleanUrl('https://evil:123@foo.bar'),undefined)
 })
+test('publisher gift links are stripped of access tokens in new and retained wire items',()=>{
+  const url='https://example.org/article?accessToken=example&sharetype=gift&access_token=another&id=5'
+  assert.equal(cleanUrl(url),'https://example.org/article?id=5')
+  assert.equal(rank([{...item,url}],now)[0].url,'https://example.org/article?id=5')
+})
 test('index adapters keep story boundaries and ignore share links',()=>{
  const block=(type,n)=>`<DIV CLASS="${type}" ID="261218p${n}"><A CLASS="ourh" HREF="https://example.org/${n}">Arts &amp; Science</A><SPAN CLASS="drhed">X:</SPAN>&nbsp;<span class="bls"><A HREF="https://x.com/news/status/${recent}">post</A></span><A HREF="https://x.com/share/status/${id(now)}">share</A>`
  const parsed=indexItems(block('item',1)+block('itc2',2),'Index')

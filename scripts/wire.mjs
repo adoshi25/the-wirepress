@@ -12,7 +12,7 @@ export function cleanUrl(input) {
     if (!['https:', 'http:'].includes(u.protocol) || u.username || u.password || !u.hostname.includes('.') || u.port) return
     u.hash=''
     for (const key of [...u.searchParams.keys()]) {
-      if (/^(utm_|fbclid|gclid|ref$|smid|unlocked_article_code|st$|token|auth)/i.test(key)) u.searchParams.delete(key)
+      if (/^(utm_|fbclid|gclid|ref$|smid|unlocked_article_code|st$|token|auth|access[-_]?token$|sharetype$)/i.test(key)) u.searchParams.delete(key)
     }
     u.searchParams.sort()
     return u.href
