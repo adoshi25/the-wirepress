@@ -21,6 +21,10 @@ jobs:
         with:
           node-version: 24
       - run: node scripts/refresh.mjs --previous-site
+        env:
+          X_BEARER_TOKEN: ${{ secrets.X_BEARER_TOKEN }}
+          X_QUERY: ${{ vars.X_QUERY }}
+          X_PAGES: ${{ vars.X_PAGES }}
       - name: Check the news tip and collect cited notes
         env:
           KEY: ${{ inputs.key }}

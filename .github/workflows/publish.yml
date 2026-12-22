@@ -31,6 +31,7 @@ jobs:
         env:
           X_BEARER_TOKEN: ${{ secrets.X_BEARER_TOKEN }}
           X_QUERY: ${{ vars.X_QUERY }}
+          X_PAGES: ${{ vars.X_PAGES }}
         run: node scripts/refresh.mjs --previous-site
       - uses: actions/upload-pages-artifact@v3
         with:

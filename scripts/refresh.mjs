@@ -1,12 +1,14 @@
 import {execFile} from 'node:child_process'
 import {promisify} from 'node:util'
 import {readFile,writeFile,rename} from 'node:fs/promises'
-import {indexItems, rank, searchX} from './wire.mjs'
+import {searchX, trendsX} from './wire.mjs'
+import {assemble,collector,discover,measure,previousX} from './engagement.mjs'
+import {selectWire} from '../docs/ranking.js'
 const target = 'docs/wire.json'
 const now = Date.now()
-const snapshots = process.env.SNAPSHOT_DIR
-let previous = []
-try { previous = JSON.parse(await readFile(target,'utf8')).items } catch {}
+const token=process.env.X_BEARER_TOKEN
+let priorWire={items:[]}
+try { priorWire=JSON.parse(await readFile(target,'utf8')) } catch {}
 if (process.argv.includes('--previous-site')) {
   const repo = process.env.GITHUB_REPOSITORY
   if (repo && /^[\w.-]+\/[\w.-]+$/.test(repo)) {
@@ -15,49 +17,46 @@ if (process.argv.includes('--previous-site')) {
       const response=await fetch('https://'+user+'.github.io/'+name+'/wire.json?t='+now,{signal:AbortSignal.timeout(12000)})
       if (response.ok) {
         const old = await response.json()
-        if (Array.isArray(old.items)) previous=old.items
+        if (Array.isArray(old.items) && previousX(old.items,now).length) priorWire=old
       }
     } catch { console.warn('Previous deployment unavailable. Using bundled edition.') }
   }
 }
-async function readIndex(name, file, url) {
-  let html
-  if (snapshots) html=await readFile(snapshots+'/'+file+'.html','utf8')
-  else {
-    const ua='Wirepress/1.0 (+https://github.com/adoshi25/the-wirepress)'
-    if (process.env.HTTPS_PROXY && !process.env.GITHUB_ACTIONS) {
-      // Support Macs where the system TLS trust store or proxy differs from Node's.
-      const {stdout}=await promisify(execFile)('curl',['-q','-fsSL','--max-time','25','--user-agent',ua,url],{maxBuffer:4000000})
-      html=stdout
-    } else {
-      const res=await fetch(url,{headers:{'User-Agent':ua},signal:AbortSignal.timeout(20000)})
-      if (!res.ok) throw new Error(name+' HTTP '+res.status)
-      html=await res.text()
-    }
+const ua='Wirepress/1.0 (+https://github.com/adoshi25/the-wirepress)'
+async function get(url,seconds=8) {
+  if (process.env.HTTPS_PROXY && !process.env.GITHUB_ACTIONS) {
+    const {stdout}=await promisify(execFile)('curl',['-q','-sS','--max-time',String(seconds),'--user-agent',ua,'-w','\n%{http_code}',url],{maxBuffer:5000000})
+    const status=Number(stdout.slice(-3))
+    if (status!==200) throw Object.assign(Error('HTTP '+status),{status})
+    return stdout.slice(0,-4)
   }
-  const items=indexItems(html,name)
-  if (!items.length) throw new Error('No discussions from '+name)
-  return items
+  const res=await fetch(url,{headers:{'User-Agent':ua},signal:AbortSignal.timeout(seconds*1000),redirect:'error'})
+  if (!res.ok) throw Object.assign(Error('HTTP '+res.status),{status:res.status})
+  return res.text()
 }
-const jobs = {
-  Techmeme:readIndex('Techmeme','tech','https://www.techmeme.com/'),
-  Mediagazer:readIndex('Mediagazer','media','https://mediagazer.com/')
+const prior=previousX(priorWire.items,now)
+let fresh=[], updates=new Map(), discovery
+if (token) {
+  let trends=[]
+  if (!process.env.X_QUERY) {
+    try { trends=await trendsX(token) }
+    catch { console.warn('X trends unavailable. Using X recent search alone.') }
+  }
+  fresh=await searchX(token,now,fetch,trends)
+  discovery=trends.length?'X trends and recent search':'X recent search'
+} else {
+  const batch=collector(async url=>JSON.parse(await get(url)))
+  fresh=await discover(batch,now)
+  updates=await measure(prior,fresh,batch,now)
+  discovery=fresh.length?'Public X timelines via FxEmbed':'Existing X posts only · timeline discovery delayed'
 }
-if (snapshots) jobs.Archive=readIndex('Techmeme','prior','')
-if (process.env.X_BEARER_TOKEN) jobs.X=searchX(process.env.X_BEARER_TOKEN,now)
-const batches = await Promise.allSettled(Object.values(jobs))
-const fresh=[], sources=[]
-for (const [i,batch] of batches.entries()) {
-  if (batch.status==='fulfilled') {
-    sources.push(Object.keys(jobs)[i])
-    fresh.push(...batch.value)
-  } else console.warn(Object.keys(jobs)[i],batch.reason.message)
-}
-if (!rank(fresh,now).length) throw new Error('No recent data. Preserving previous edition.')
-// Refresh known story links, expire stale entries, and keep items that rolled off the front page.
-const seen=new Set(fresh.filter(i=>i.source!=='X').map(i=>i.key))
-const retained=previous.filter(i=>!seen.has(i.key) && (i.source!=='X' || sources.includes('X')))
-const items=rank([...fresh.filter(i=>i.source!=='X'),...retained,...fresh.filter(i=>i.source==='X')],now).slice(0,400)
-await writeFile(target+'.tmp', JSON.stringify({checked:now,sources,items})+'\n')
+const retained=token ? prior.filter(i=>i.posts.every(p=>p.via==='X API')) : prior
+const items=selectWire(assemble(fresh,retained,now,updates))
+if (!items.length) throw Error('No X posts in the past 48 hours. Preserving the previous deployment.')
+const sources=[...new Set(items.flatMap(i=>i.posts.map(p=>p.via)))]
+const lastDiscovery=fresh.length ? now : priorWire.lastDiscovery || priorWire.checked
+const checked=fresh.length || updates.size ? now : Math.max(...items.flatMap(i=>i.posts.map(p=>p.sampled)))
+await writeFile(target+'.tmp',JSON.stringify({checked,lastDiscovery,discovery,sources,items})+'\n')
 await rename(target+'.tmp',target)
-console.log(items.length,'stories,',new Set(items.flatMap(i=>i.posts.map(p=>p.id))).size,'distinct X posts via',sources.join(', '))
+console.log(discovery, fresh.length,'results,',updates.size,'rechecked')
+console.log(items.length,'stories,',items.filter(i=>i.viewed).length,'with views,',items.filter(i=>i.compared).length,'with repeat measurements')

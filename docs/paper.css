@@ -180,3 +180,13 @@ dialog input{display:block;width:100%;padding:13px;border:1px solid #aaa;backgro
 .ticker .checked{font:400 11px var(--sans);color:#65655f;margin-right:9px;padding-right:15px;border-right:1px solid var(--light)}
 li a{-webkit-line-clamp:3}
 @media(max-width:900px){.ticker .checked{display:none}}
+.livebar{display:flex;align-items:baseline;gap:12px;margin:10px 0 3px;padding-bottom:14px;border-bottom:1px solid var(--light)}
+.livebar button{font:600 12px var(--sans);white-space:nowrap}
+.livebar i{margin-right:6px;background:transparent;border:1px solid var(--red)}
+.livebar [aria-pressed=true] i{background:var(--red)}
+.meta strong{color:var(--red)}
+.evidence p,.evidence p a{font:15px/1.6 var(--sans);margin:0}
+.evidence p a{text-decoration:underline;text-underline-offset:3px}
+.item .when small,.item h2,.trendhead{overflow-wrap:anywhere}
+.item>div:last-child{min-width:0}
+@media(max-width:680px){.wiretabs{gap:0 16px;justify-content:space-between}.wiretabs select{margin:0 0 8px}.livebar small{font-size:11px}}

@@ -1,7 +1,9 @@
 // Run on a persistent host with a preconfigured X filtered-stream rule.
 import {readFile,writeFile,rename} from 'node:fs/promises'
 import {setTimeout as sleep} from 'node:timers/promises'
-import {fields,rank,xItems} from './wire.mjs'
+import {selectWire} from '../docs/ranking.js'
+import {assemble,previousX} from './engagement.mjs'
+import {fields,xItems} from './wire.mjs'
 import {Readable} from 'node:stream'
 import {createInterface} from 'node:readline'
 const token=process.env.X_BEARER_TOKEN
@@ -12,6 +14,7 @@ const rules=await fetch(endpoint+'/rules',{headers,redirect:'error',signal:Abort
 if(!rules.ok || !(await rules.json()).data?.length) throw Error('An accessible X filtered stream with at least one existing rule is required.')
 const path='docs/wire.json'
 let wire=JSON.parse(await readFile(path,'utf8'))
+wire.items=previousX(wire.items,Date.now()).filter(i=>i.posts.every(p=>p.via==='X API'))
 let delay=2000
 for (;;) {
   let timer
@@ -35,10 +38,8 @@ for (;;) {
       }
       const now=Date.now()
       if(now-wire.checked<(pending.length?3000:60000))continue
-      const items=rank([...wire.items,...pending],now)
-      // Bound the file but reserve space for fresh links without engagement yet.
-      const recent=[...items].sort((a,b)=>b.latest-a.latest).slice(0,100)
-      wire={checked:now,items:[...new Set([...items.slice(0,300),...recent])],sources:['X stream']}
+      const items=selectWire(assemble(pending,wire.items,now))
+      wire={checked:now,items,sources:['X API','X stream'],discovery:'X filtered stream'}
       pending=[]
       await writeFile(path+'.tmp',JSON.stringify(wire))
       await rename(path+'.tmp',path)

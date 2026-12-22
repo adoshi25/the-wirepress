@@ -6,12 +6,12 @@
 <meta name="theme-color" content="#fcfaf5">
 <meta name="description" content="The Wirepress is an independent, open-source newspaper. Read original editions and follow the past 48 hours of public conversations on X.">
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://api.fxtwitter.com; style-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <title>The Wirepress</title>
 <link rel="icon" href="assets/mark.svg">
 <link rel="preload" href="assets/fraktur.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="paper.css">
-<script src="paper.js" defer></script>
+<script src="paper.js" type="module"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to the stories</a>
@@ -27,7 +27,7 @@
   </div>
   <nav aria-label="Newspaper sections">
     <a href="#home">Front Page</a>
-    <a href="#latest"><i></i>Latest</a>
+    <a href="#latest"><i></i>Latest</a><a href="#views">Most viewed on X</a>
     <a href="#technology">Technology</a><a href="#business">Business</a><a href="#politics">Politics</a><a href="#science">Science</a><a href="#culture">Culture</a><a href="#sports">Sports</a>
     <a href="#about">Our Newsroom</a>
   </nav>
