@@ -48,7 +48,7 @@ export function startLive(getItems,changed) {
     const timeout=setTimeout(()=>controller.abort(),8000)
     let delay=8000
     try {
-      const res=await fetch(post ? base+'status/'+post.id : timeline(handle),{
+      const res=await fetch(post ? base+'status/'+post.id : timeline(handle,Math.floor(index/feeds.length)%2?'statuses':'media'),{
         credentials:'omit',referrerPolicy:'no-referrer',redirect:'error',signal:controller.signal
       })
       if (res.status===429) delay=90000
@@ -72,7 +72,7 @@ export function startLive(getItems,changed) {
         state.articles.delete(id)
       }
       failures=0
-      state.status='FxEmbed · '+state.posts.size+' posts checked in this tab'
+      state.status='FxEmbed · '+state.posts.size+(state.posts.size===1?' post':' posts')+' checked in this tab'
     } catch {
       if (++failures>=3) {
         state.status='Live checks delayed. Retrying in a minute.'

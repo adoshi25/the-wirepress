@@ -3,9 +3,11 @@ import {cleanUrl,posted,topics} from './links.js'
 import {hour,observation,validCounts,validNumber} from './ranking.js'
 export const feeds=['AP','Reuters','BBCWorld','AJEnglish','NPR','guardian','business','WSJ',
   'nature','ScienceMagazine','NASA','NatGeo','TheVerge','Variety','THR','AP_Sports','espn','BBCSport',
-  'SpaceX','USGS','UN','NobelPrize','OpenAI','AnthropicAI','GoogleDeepMind','FIFAcom','NBA','Olympics']
+  'SpaceX','USGS','UN','NobelPrize','OpenAI','AnthropicAI','GoogleDeepMind','FIFAcom','NBA','Olympics',
+  'NASAWebb','BBCBreaking','UNICEF','WHO','premierleague','FabrizioRomano','NFL','Billboard',
+  'RollingStone','MrBeast','karpathy','sama','elonmusk','sundarpichai','WhiteHouse','POTUS']
 export const base='https://api.fxtwitter.com/2/'
-export const timeline=handle=>base+'profile/'+handle+'/statuses?count=20'
+export const timeline=(handle,kind='statuses')=>base+'profile/'+handle+'/'+(kind==='statuses'?'statuses?count=20':kind)
 
 export function fxPost(status,now) {
   const user=status?.author?.screen_name
@@ -26,13 +28,14 @@ export function feedItems(data,handle,now) {
     const post=fxPost(status,now)
     if (!post || post.user.toLowerCase()!==handle.toLowerCase() || status.replying_to || status.reposted_by) continue
     const native=status.article?.title
-    const card=cleanUrl(status.card?.url)
+    const external=status.raw_text?.facets?.find(f=>f.type==='url' && f.replacement?.startsWith('https://'))
+    const card=cleanUrl(status.card?.url || external?.replacement)
     const linked=!native && card?.startsWith('https://') && !/(^|\.)(x\.com|twitter\.com|t\.co)$/i.test(new URL(card).hostname)
     const url=linked ? card : 'https://x.com/'+post.user+'/status/'+post.id
     const tag=status.raw_text?.facets?.find(f=>f.type==='hashtag')?.display
     const kind=status.media?.videos?.length ? 'Video' : status.media?.photos?.length ? 'Photo' : 'Post'
     const subject=tag || topics(status.text)
-    const title=native || (linked && status.card.title) || (subject ? kind+' · '+subject : kind+' by @'+post.user)
+    const title=native || (linked && status.card?.title) || (subject ? kind+' · '+subject : kind+' by @'+post.user)
     if (typeof title!=='string') continue
     const label=title.replace(/<[^>]*>/g,'').replace(/\s+/g,' ').trim()
     if (!label) continue

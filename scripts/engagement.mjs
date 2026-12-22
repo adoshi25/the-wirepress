@@ -29,9 +29,13 @@ export function collector(read, deadline=Date.now()+75000) {
 }
 
 export async function discover(batch,now) {
-  const articles=new Map()
-  await batch(feeds,timeline,(handle,data)=>articles.set(handle,feedItems(data,handle,now)))
-  return feeds.flatMap(handle=>articles.get(handle)||[])
+  // The media and standard timelines can be available independently.
+  const results=new Map()
+  const tasks=feeds.flatMap(handle=>['media','statuses'].map(kind=>({handle,kind})))
+  await batch(tasks,({handle,kind})=>timeline(handle,kind),(task,data)=>{
+    results.set(task,feedItems(data,task.handle,now))
+  })
+  return tasks.flatMap(task=>results.get(task)||[])
 }
 
 // Only posts discovered from X itself can carry forward into a new wire.

@@ -109,3 +109,18 @@ test('the bundled wire contains only X post IDs, public metrics, and links',asyn
     assert.ok(!('views' in post) || Number.isSafeInteger(post.views))
   }
 })
+
+test('media posts remain discoverable if the standard timeline is unavailable',async()=>{
+  const {discover}=await import('../scripts/engagement.mjs')
+  const post={id:id(3),type:'status',author:{screen_name:'Reuters'},text:'New report from NASA. Read the full article.',
+    views:700,media:{videos:[{}]},raw_text:{facets:[{type:'url',replacement:'https://example.org/story?utm_source=x'}]}}
+  const fresh=await discover(async(tasks,url,accept)=>{
+    const media=tasks.find(task=>url(task)==='https://api.fxtwitter.com/2/profile/Reuters/media')
+    accept(media,{code:200,results:[post]})
+  },now)
+  assert.equal(fresh.length,1)
+  assert.equal(fresh[0].url,'https://example.org/story')
+  assert.equal(fresh[0].posts[0].views,700)
+  assert.ok(!JSON.stringify(fresh).includes('Read the full article'))
+  assert.equal(assemble([...fresh,...fresh],[],now)[0].views,700)
+})

@@ -16,8 +16,9 @@ export function posted(id) {
 }
 // Pick a few names or tags to describe a native post without reproducing its text.
 export function topics(text) {
-  const names=(text||'').replace(/https?:\/\/\S+/g,' ').match(/(?:[#@][\p{L}\p{N}_]+|\b\p{Lu}[\p{L}\d.-]*(?: +(?:of +|the +)?\p{Lu}[\p{L}\d.-]*){0,3})/gu)||[]
-  const unique=new Set(names.filter(t=>t.length>2 && t.length<=44 &&
-    !/^(?:the|watch|listen|live|breaking|news|update|this|new|today|yesterday|tomorrow|monday|tuesday|wednesday|thursday|friday|saturday|sunday|what|how|read|exclusive|from|after|here|more|just|now|for|that|our|these|his|her|and|with|but|they|their|some|video|photo)$/i.test(t)))
+  if (typeof text!=='string') return ''
+  const names=text.replace(/https?:\/\/\S+/g,' ').replace(/([a-z])\. /g,'$1 | ').match(/(?:[#@][\p{L}\p{N}_]+|\b\p{Lu}[\p{L}\d.-]*(?: +(?:of +|the +)?\p{Lu}[\p{L}\d.-]*){0,3})/gu)||[]
+  const unique=new Set(names.map(t=>t.replace(/^(?:The|A|An|From|With|Some of|Today|New details on) /,'').replace(/\.$/,'')).filter(t=>t.length>2 && t.length<=44 &&
+    !/^(?:the|watch|listen|live|breaking|news|update|this|new|today|yesterday|tomorrow|monday|tuesday|wednesday|thursday|friday|saturday|sunday|what|how|read|exclusive|from|after|here|more|just|now|for|that|our|these|his|her|and|with|but|they|their|some|video|photo|dec|jan|feb|mar|apr|jun|jul|aug|sep|oct|nov|four|you|they|week|thousands|police|workers|why|its|when|where|who|which|first|last|best|top|all|still|five|six|three|two)$/i.test(t)))
   return [...unique].slice(0,3).join(' · ')
 }
