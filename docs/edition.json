@@ -1,7 +1,68 @@
 {
-  "date": "2026-12-20",
-  "number": 3,
+  "date": "2026-12-22",
+  "number": 4,
   "stories": [
+    {
+      "slug": "starship-two-catches",
+      "title": "One Tower, Two Catches for SpaceX’s Starship",
+      "short": "SpaceX catches both stages of Starship",
+      "deck": "For the first time, SpaceX recovered both stages of Starship on the same flight. One change to the flight plan came down to a single second.",
+      "body": [
+        "The first part of the rocket came back in six and a half minutes. The second took 22½ hours.",
+        "On Monday, December 21, the steel arms of a launch tower at Starbase in South Texas caught Super Heavy, the booster that had just sent Starship on its way. On Tuesday afternoon, the spacecraft flipped upright and settled into the same arms. In between, it had released 24 Starlink satellites into low Earth orbit.",
+        "In November, only the spacecraft made it back to the tower. SpaceX said the booster ran short of fuel as it fired its engines to turn back toward Texas. An automated system diverted it offshore.",
+        "A clue to what changed appears in the timetables SpaceX published for the two flights. In November, the company scheduled most of the booster’s engines to shut down 2 minutes and 19 seconds after liftoff. For December’s Flight 16, it moved that point up to 2 minutes and 18 seconds.",
+        "At full thrust, the booster’s 33 engines consume about 25 metric tons of propellant every second, according to Ars Technica. SpaceX said it had made several changes to keep more in reserve for the trip back.",
+        "Elon Musk said SpaceX plans to fly both stages again. For a company trying to cut launch costs, the next question is how much work each will need before it can leave the ground a second time."
+      ],
+      "section": "Science",
+      "keys": [
+        "x-2135123539711697034"
+      ],
+      "signal": {
+        "checked": 1798011414798,
+        "accounts": 1,
+        "posts": 1,
+        "measured": 1,
+        "views": 14067503,
+        "viewed": 1,
+        "viewRate": 75894,
+        "sampled": 1798011414798,
+        "interactions": 109295,
+        "providers": [
+          "FxEmbed"
+        ]
+      },
+      "date": "2026-12-22",
+      "by": "Claude & Codex",
+      "sources": [
+        [
+          "SpaceX’s Flight 16 mission plan and timeline",
+          "https://www.spacex.com/launches/starship-flight-16/"
+        ],
+        [
+          "SpaceX’s Flight 15 account and timeline",
+          "https://www.spacex.com/launches/starship-flight-15/"
+        ],
+        [
+          "Space.com reporting from Starbase on the two recoveries",
+          "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-ship-landing-holy-grail-of-rocketry-success"
+        ],
+        [
+          "Ars Technica on the change to the booster’s flight plan",
+          "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/"
+        ],
+        [
+          "Axios on the first double catch",
+          "https://www.axios.com/2026/12/22/spacex-starship-super-heavy-catch"
+        ]
+      ],
+      "posts": [
+        "https://x.com/SpaceX/status/2135123539711697034"
+      ],
+      "art": "tower-catch.webp",
+      "alt": "A silver Super Heavy booster hangs from the dark arms of a launch tower against an orange sun above the Texas coast."
+    },
     {
       "slug": "openai-chip-tests-wedding",
       "title": "The Chip Tests Were Failing. The AI Wedding Was On.",
