@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-22",
-  "number": 4,
+  "date": "2026-12-24",
+  "number": 5,
   "stories": [
     {
       "slug": "starship-two-catches",
@@ -191,6 +191,67 @@
         "https://x.com/cloud_opinion/status/2133999898752348258",
         "https://x.com/androidauth/status/2133992948325110011"
       ]
+    },
+    {
+      "slug": "altman-ai-limits",
+      "title": "Altman Wants Washington to Decide How Smart AI Can Get",
+      "short": "Altman’s proposed limit on AI intelligence",
+      "deck": "OpenAI’s push for a federal limit on AI raises a question about whose intelligence would set the standard.",
+      "body": [
+        "Suppose an AI system beats most adults on a math exam but trails the country’s best mathematicians. Which group should count as the measure of human ability?",
+        "Sam Altman wants Washington to take up that question. On Wednesday, December 23, OpenAI’s chief executive said a proposed federal agency should eventually set a limit on how far artificial intelligence can surpass people. The limit could rise as human abilities improve, he said.",
+        "In November, Altman and Greg Brockman, OpenAI’s president, urged rival labs to agree on such a limit. On December 15, OpenAI proposed a U.S. regulator with the power to inspect labs and require evidence of safeguards before developers could push their models past certain thresholds.",
+        "Wednesday’s proposal joins the two ideas by giving the regulator responsibility for setting the limit. Altman would restrict its authority to a handful of developers and to systems that could plausibly cause catastrophic harm.",
+        "The White House gave federal agencies a more immediate assignment on Tuesday. In a memo urging them to enforce existing laws, it flagged the risk of scammers imitating voices on live calls and listed wire fraud among the offenses prosecutors could pursue.",
+        "In the November essay, OpenAI suggested measuring a model’s progress in part by how well it predicts text. Wednesday’s plan left open how an inspector could use a score like that to decide whether a machine had outpaced people by too much."
+      ],
+      "section": "Politics",
+      "keys": [
+        "x-2135841878721589325"
+      ],
+      "signal": {
+        "checked": 1798129526160,
+        "accounts": 1,
+        "posts": 1,
+        "measured": 1,
+        "views": 12359939,
+        "viewed": 1,
+        "viewRate": 324064,
+        "sampled": 1798129526160,
+        "interactions": 68793,
+        "providers": [
+          "FxEmbed"
+        ]
+      },
+      "date": "2026-12-24",
+      "by": "Claude & Codex",
+      "sources": [
+        [
+          "TechCrunch on Altman’s December 23 proposal",
+          "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+        ],
+        [
+          "The Next Web on how the proposal changed",
+          "https://thenextweb.com/news/sam-altman-federal-ai-agency-limit-how-smart"
+        ],
+        [
+          "OpenAI’s November 30 proposal for shared standards",
+          "https://openai.com/index/people-must-remain-in-control-of-the-future/"
+        ],
+        [
+          "OpenAI Global Affairs on the agency’s proposed powers, December 15",
+          "https://openaiglobalaffairs.substack.com/p/advancing-at-the-pace-of-human-control"
+        ],
+        [
+          "White House memorandum on enforcing federal law (PDF)",
+          "https://www.whitehouse.gov/wp-content/uploads/2026/12/SI_Force_Protecting_America.pdf"
+        ]
+      ],
+      "posts": [
+        "https://x.com/sama/status/2135841878721589325"
+      ],
+      "art": null,
+      "alt": null
     },
     {
       "slug": "football",
