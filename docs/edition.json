@@ -1,7 +1,68 @@
 {
-  "date": "2026-12-24",
-  "number": 6,
+  "date": "2026-12-25",
+  "number": 7,
   "stories": [
+    {
+      "slug": "ronaldo-road-to-1000",
+      "title": "Ronaldo Is Eight Goals From 1,000. Or Nine.",
+      "short": "Ronaldo’s two countdowns to 1,000",
+      "deck": "After Cristiano Ronaldo’s winner in the Saudi Super Cup, a header from October still divides the scorekeepers.",
+      "body": [
+        "Cristiano Ronaldo won a trophy with a penalty in Kuwait on Wednesday. To see how close that kick brought him to 1,000 goals, turn to two pages on the Saudi Pro League’s website.",
+        "The first is the league’s account of the December 23 Saudi Super Cup final in Kuwait City. It puts Ronaldo at 992 career goals, eight short of the milestone, after Al Nassr’s 3–1 victory over defending champion Al Ahli.",
+        "Rakan Al Ghamdi opened the scoring for Al Nassr and Ivan Toney equalized from the penalty spot. In the 72nd minute, Ronaldo slipped between two defenders, drew a foul and converted the penalty himself. Sadio Mané added a third in the 88th minute.",
+        "The other page takes you back to October 23, when Al Nassr beat Al Faisaly by the same score. In the 49th minute, João Félix swung in a free kick from the right. Ronaldo rose to meet it.",
+        "The league credited Ronaldo with the goal, according to The Associated Press. Yet the league’s play-by-play still lists two entries for that minute. One describes Ronaldo’s header missing to the left. The other records an own goal by Al Faisaly defender Andrei Girotto.",
+        "The statistics firm Opta also judged that Girotto had the decisive touch, according to Sky Sports. Take that October goal off Ronaldo’s tally and Wednesday’s penalty becomes No. 991. On that count, he has nine to go."
+      ],
+      "section": "Sports",
+      "keys": [
+        "x-2135797274504774058"
+      ],
+      "signal": {
+        "checked": 1798216610834,
+        "accounts": 1,
+        "posts": 1,
+        "measured": 1,
+        "views": 3292080,
+        "viewed": 1,
+        "viewRate": 5670,
+        "sampled": 1798216610834,
+        "interactions": 123757,
+        "providers": [
+          "FxEmbed"
+        ]
+      },
+      "date": "2026-12-25",
+      "by": "Claude & Codex",
+      "sources": [
+        [
+          "Saudi Pro League on the final and Ronaldo’s career total",
+          "https://www.spl.com.sa/en/news/we-deserve-this-ronaldo-reigns-again-as-al-nassr-seal-saudi-super-cup"
+        ],
+        [
+          "Saudi Pro League’s play-by-play for Al Faisaly against Al Nassr, 49th minute",
+          "https://www.spl.com.sa/en/match/4e9242db67254b5891d7929681bde699/al-faisaly-vs-al-nassr/commentary"
+        ],
+        [
+          "Associated Press on the winning penalty and the disputed goal",
+          "https://www.sportsnet.ca/soccer/article/cristiano-ronaldo-scores-moving-closer-to-1000-goals-as-al-nassr-wins-saudi-super-cup/"
+        ],
+        [
+          "Sky Sports on how Opta scored the October match",
+          "https://www.skysports.com/football/news/13624564/cristiano-ronaldo-al-nassr-forward-reaches-990-career-goals-with-saudi-pro-league-double-or-is-it-991"
+        ],
+        [
+          "Al Jazeera on the Saudi Super Cup in Kuwait",
+          "https://www.aljazeera.com/sports/2026/12/23/cristiano-ronaldo-goal-helps-al-nassr-beat-al-ahli-to-win-saudi-super-cup"
+        ]
+      ],
+      "posts": [
+        "https://x.com/FabrizioRomano/status/2135797274504774058"
+      ],
+      "art": "ronaldo-header.webp",
+      "alt": "In a yellow No. 7 shirt, Cristiano Ronaldo leaps toward a ball and casts two long shadows across a green pitch."
+    },
     {
       "slug": "starship-two-catches",
       "title": "One Tower, Two Catches for SpaceX’s Starship",

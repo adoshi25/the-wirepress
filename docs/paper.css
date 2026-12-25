@@ -79,6 +79,7 @@ aside>.arrow{font-size:12px}
 .card{padding:0 var(--gap);display:flex;flex-direction:column}
 .card+.card{border-left:1px solid var(--light)}
 .card img{aspect-ratio:1.94;object-position:center 43%;margin-bottom:19px}
+img[src="assets/ronaldo-header.webp"]{object-position:40% top}
 .card h2{margin:9px 0 12px;font-size:clamp(25px,2.15vw,33px)}
 .card p,.listing p{font-size:17px}
 .card>a{flex:1}
