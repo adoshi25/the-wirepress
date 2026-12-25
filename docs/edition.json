@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "number": 7,
+  "number": 8,
   "stories": [
     {
       "slug": "ronaldo-road-to-1000",
@@ -211,6 +211,62 @@
       ],
       "art": "pricing.webp",
       "alt": "A giant red apple with a barcode tag rises over New York Harbor."
+    },
+    {
+      "slug": "dutch-meta-glasses",
+      "title": "Dutch Judge Orders Meta to Stop Selling Its Smart Glasses",
+      "short": "Dutch court halts Meta smart glasses sales",
+      "deck": "The court found that a blinking light on the frames did too little to protect people from being filmed without their knowledge.",
+      "body": [
+        "When someone takes a photo with Meta’s smart glasses, a small light on the frames flashes briefly. For video, it keeps blinking. To catch either signal, a passerby first has to suspect that a pair of ordinary-looking glasses might contain a camera.",
+        "That uncertainty could make people self-conscious even around someone wearing ordinary glasses, a judge at the Amsterdam District Court reasoned. In an interim ruling on December 24, the judge ordered Meta to stop offering its smart glasses to the Dutch public immediately, both directly and through third parties.",
+        "The order leaves owners free to keep their glasses. Meta said it plans to appeal. It said the judge misunderstood how its privacy safeguards work and argued that they offer more protection than those on smartphones.",
+        "The Meta subsidiary that sells the glasses must tell the two rights groups that brought the case, Offlimits and Firewall, how it has complied. That written report is due January 17, 2027. Starting the next day, the subsidiary faces penalties of €100,000 a day, up to €10 million, for violating the sales order or failing to report.",
+        "The ruling also limits what a second subsidiary, Meta Platforms Ireland, can do with recordings made by the glasses. If the images or audio can identify someone living in the Netherlands, the company needs a legal basis under European Union privacy law to process them, including for AI training."
+      ],
+      "section": "Technology",
+      "keys": [
+        "x-2136078369858933060"
+      ],
+      "signal": {
+        "checked": 1798239367132,
+        "accounts": 1,
+        "posts": 1,
+        "measured": 1,
+        "views": 1313194,
+        "viewed": 1,
+        "viewRate": null,
+        "sampled": 1798239367132,
+        "interactions": 9894,
+        "providers": [
+          "FxEmbed"
+        ]
+      },
+      "date": "2026-12-25",
+      "by": "Claude & Codex",
+      "sources": [
+        [
+          "Amsterdam District Court’s December 24 summary (Dutch)",
+          "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden"
+        ],
+        [
+          "Amsterdam District Court’s interim order, sections 5.1–5.6 (Dutch)",
+          "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12601"
+        ],
+        [
+          "Reuters on the ruling and Meta’s response",
+          "https://live.euronext.com/en/financial-news/meta-ordered-halt-sales-smart-glasses-netherlands"
+        ],
+        [
+          "BBC News on the ruling and Meta’s response",
+          "https://www.bbc.com/news/articles/cqdrrd642v36o"
+        ]
+      ],
+      "posts": [
+        "https://x.com/BBCWorld/status/2136078369858933060"
+      ],
+      "art": null,
+      "alt": null
     },
     {
       "slug": "helium",
