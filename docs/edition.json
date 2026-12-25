@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "number": 5,
+  "number": 6,
   "stories": [
     {
       "slug": "starship-two-catches",
@@ -191,6 +191,63 @@
         "https://x.com/cloud_opinion/status/2133999898752348258",
         "https://x.com/androidauth/status/2133992948325110011"
       ]
+    },
+    {
+      "slug": "ukraine-starlink-speed-limit",
+      "title": "Why SpaceX Put a Speed Limit on Starlink in Ukraine",
+      "short": "Kyiv disputes SpaceX’s Starlink limits",
+      "deck": "Ukraine and SpaceX disagree over whether a U.S. Air Force contract allowed Ukrainian forces to use the satellite service on drones.",
+      "body": [
+        "The speed limit SpaceX set for satellite internet service in Ukraine came in miles per hour. It governed how fast a terminal could travel and stay connected.",
+        "On Wednesday, December 23, SpaceX said it imposed the limit in October when it suspected Ukrainian forces were using the service on drones. The company said its contract with the U.S. Air Force limited service to land and sea, excluding aircraft.",
+        "The Air Force bought about 3,500 connections for Ukraine under a plan called Starshield Roaming. In a briefing for Congress, SpaceX said the Air Force manages those lines. The service runs on the commercial Starlink network, which SpaceX operates.",
+        "Denys Sienik, Ukraine’s top diplomat in Washington, told Radio Free Europe/Radio Liberty that Kyiv understood the agreement to cover slow-moving aircraft. He said Ukraine had received no warning that it was using the service improperly.",
+        "SpaceX said the Air Force had confirmed that the restriction was consistent with the contract. The Air Force had yet to answer the news outlet’s questions as of December 23.",
+        "SpaceX said it lifted the limit on the contracted lines in Ukrainian-held territory after learning that some drones were protecting civilians. A November 16 letter from the company to Senator Richard Blumenthal dates that change to October 23. SpaceX said it kept the limit in Russian-occupied areas to prevent offensive strikes. Sienik said Ukraine considers its operations there defensive, too."
+      ],
+      "section": "Technology",
+      "keys": [
+        "x-2135767403476734381"
+      ],
+      "signal": {
+        "checked": 1798172735776,
+        "accounts": 1,
+        "posts": 1,
+        "measured": 1,
+        "views": 7294001,
+        "viewed": 1,
+        "viewRate": 21336,
+        "sampled": 1798172735776,
+        "interactions": 24141,
+        "providers": [
+          "FxEmbed"
+        ]
+      },
+      "date": "2026-12-24",
+      "by": "Claude & Codex",
+      "sources": [
+        [
+          "SpaceX’s briefing for Congress on service in Ukraine (PDF)",
+          "https://content.spacex.com/cms-assets/assets/2026_Ukraine_Space_X_Briefing_509b51b920.pdf"
+        ],
+        [
+          "Radio Free Europe/Radio Liberty’s interview with Ukraine’s top diplomat in Washington",
+          "https://www.rferl.org/a/33926764.html"
+        ],
+        [
+          "Defense News on the Air Force contract",
+          "https://www.defensenews.com/industry/techwatch/2026/12/23/spacex-says-it-slowed-starlink-in-ukraine-claims-unauthorized-drone-use/"
+        ],
+        [
+          "Senate correspondence including SpaceX’s November 16 response (PDF)",
+          "https://www.hsgac.senate.gov/wp-content/uploads/2026.11.24-Letter-from-Blumenthal-to-SpaceX.pdf"
+        ]
+      ],
+      "posts": [
+        "https://x.com/SpaceX/status/2135767403476734381"
+      ],
+      "art": null,
+      "alt": null
     },
     {
       "slug": "altman-ai-limits",
