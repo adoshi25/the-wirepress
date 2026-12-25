@@ -7,10 +7,10 @@ export function shortlist(items,stories) {
   const ids=new Set(stories.flatMap(s=>s.posts.map(url=>url.split('/').at(-1))))
   const titles=new Set()
   return [...items].sort(byViews).filter(item=>{
-    const title=item.title.toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim()
+    const title=item.title===item.source ? '' : item.title.toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim()
     if (!/^x-\d+$/.test(item.key) || keys.has(item.key) || urls.has(item.url) ||
       titles.has(title) || item.posts.some(p=>ids.has(p.id))) return false
-    if (!item.title.startsWith('Post by @')) titles.add(title)
+    if (title) titles.add(title)
     for (const p of item.posts) ids.add(p.id)
     return true
   })

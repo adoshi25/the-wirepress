@@ -40,8 +40,13 @@ export async function discover(batch,now) {
 
 // Only posts discovered from X itself can carry forward into a new wire.
 export function previousX(items,now) {
-  return rank(items.filter(i=>/^x-\d{17,20}$/.test(i.key) &&
+  const previous=rank(items.filter(i=>/^x-\d{17,20}$/.test(i.key) &&
     i.posts.every(p=>['FxEmbed','X API'].includes(p.via))),now)
+  // Older snapshots carry generated media labels for up to 48 hours.
+  for (const item of previous) {
+    item.title=item.title.replace(/^(?:Photo|Video|Post)(?: · | by (?=@\w+$))/, '')
+  }
+  return previous
 }
 
 export async function measure(previous,fresh,batch,now) {

@@ -33,9 +33,7 @@ export function feedItems(data,handle,now) {
     const linked=!native && card?.startsWith('https://') && !/(^|\.)(x\.com|twitter\.com|t\.co)$/i.test(new URL(card).hostname)
     const url=linked ? card : 'https://x.com/'+post.user+'/status/'+post.id
     const tag=status.raw_text?.facets?.find(f=>f.type==='hashtag')?.display
-    const kind=status.media?.videos?.length ? 'Video' : status.media?.photos?.length ? 'Photo' : 'Post'
-    const subject=tag || topics(status.text)
-    const title=native || (linked && status.card?.title) || (subject ? kind+' · '+subject : kind+' by @'+post.user)
+    const title=native || (linked && status.card?.title) || tag || topics(status.text) || '@'+post.user
     if (typeof title!=='string') continue
     const label=title.replace(/<[^>]*>/g,'').replace(/\s+/g,' ').trim()
     if (!label) continue

@@ -20,7 +20,7 @@ export function xItems(response,now=Date.now(),trends=[]) {
     const url=!native && link ? cleanUrl(link.unwound_url||link.expanded_url) : 'https://x.com/'+user+'/status/'+p.id
     const topic=trends.find(t=>p.text?.toLowerCase().includes(t.toLowerCase())) ||
       p.entities?.annotations?.[0]?.normalized_text || p.entities?.hashtags?.[0]?.tag || topics(p.text)
-    const label=native || link?.title || (topic ? topic+' · @'+user : link ? new URL(url).hostname+' · @'+user : 'Post by @'+user)
+    const label=native || link?.title || (topic ? topic+' · @'+user : link ? new URL(url).hostname+' · @'+user : '@'+user)
     if (typeof label!=='string') continue
     const title=label.replace(/<[^>]*>/g,'').replace(/\s+/g,' ').trim().slice(0,130)
     const m=p.public_metrics||{}

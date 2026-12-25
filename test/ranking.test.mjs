@@ -91,6 +91,26 @@ test('public timeline reads only its own public posts and never exports a raw bo
   assert.doesNotMatch(JSON.stringify(items),/secret|body not for publication/)
   assert.equal(assemble(items,[{...item(2,99999),key:'old-index'}],now).length,1)
 })
+test('wire headlines use topics, article titles or handles without media labels',()=>{
+  const post={type:'status',author:{screen_name:'News'},views:250}
+  const results=[{media:{photos:[{}]},text:'NASA'},
+    {media:{videos:[{}]},text:'Starship'},{text:'London'},
+    {article:{title:'Video Games in London'}},{media:{videos:[{}]}},{}]
+    .map((data,n)=>({...post,...data,id:id(n)}))
+  const items=feedItems({code:200,results},'News',now)
+  assert.deepEqual(items.map(i=>i.title),['NASA','Starship','London','Video Games in London','@News','@News'])
+  assert.equal(shortlist(rank(items,now),[]).length,items.length)
+  const api=xItems({includes:{users:[{id:'1',username:'News'}]},data:[{id:id(9),author_id:'1'}]},now)
+  assert.equal(api[0].title,'@News')
+})
+test('retained wire items lose only the old generated prefixes and keep their metrics',()=>{
+  const old=['Photo · Paris','Video · Starship · Flight','Post · London','Video by @News','Post by @News','Photo Finish']
+    .map((title,n)=>({...item(n,100-n),title}))
+  const next=assemble([],old,now)
+  assert.deepEqual(next.map(i=>i.title),['Paris','Starship · Flight','London','@News','@News','Photo Finish'])
+  assert.deepEqual(next.map(i=>i.views),old.map(i=>i.posts[0].views))
+  assert.equal(old[0].title,'Photo · Paris')
+})
 test('extra reader samples do not overwrite or double count the deployed snapshot',()=>{
   const [base]=rank([item(1,200,1,now-hour)],now)
   const fresh=item(1,310)

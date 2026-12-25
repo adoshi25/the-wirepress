@@ -76,6 +76,14 @@ function front(){
     <div class="subhead"><h2>More from this edition</h2><a href="#latest" class="arrow">The latest on X <span>→</span></a></div>
     <div class="columns">${others.slice(3).map(listing).join('')}</div>`
 }
+function wireRow(i) {
+  const story=storyFor(i), title=story?.short || i.title
+  const handleOnly=title===i.source
+  const source=handleOnly?'':`<small>${esc(i.source)}</small>`
+  const post=link(postURL(i.posts[0]),handleOnly?'View on X':'@'+i.posts[0].user)
+  return `<div class="item"><div class="when">${age(i.latest)}${source}</div><div><h2><a href="#wire/${esc(i.key)}">${esc(title)}</a></h2>
+  <div class="meta"><strong>${detail(i)}</strong>${i.posts.length>1?' · '+nAccounts(i):''} · ${post} ${story?` · <a href="${article(story)}">Read our story →</a>`:''}</div></div></div>`
+}
 function wireList(sort) {
   const items=active(+filter)
   const sorted=sort==='latest'?latest(items):sort==='views'?mostViewed(items):sort==='viral'?viral(items):sort==='rising'?rising(items):popular(items)
@@ -96,8 +104,7 @@ function wireList(sort) {
   <select id="window" aria-label="Time window">${['6','12','24','48'].map(h=>`<option value="${h}" ${filter===h?'selected':''}>Past ${h} hours</option>`).join('')}</select></div>
   <p class="explain">${explain[sort]} <a href="#about">How we count</a></p>
   <div class="livebar"><button data-act="live" aria-pressed="${!!live}"><i></i>${live?'Stop live checks':'Start live checks'}</button><small>${live?esc(live.status):'Check public feeds directly with FxEmbed in this tab.'}</small></div>
-  ${sorted.slice(0,shown).map(i=>`<div class="item"><div class="when">${age(i.latest)}<small>${esc(i.source)}</small></div><div><h2><a href="#wire/${esc(i.key)}">${esc(headline(i))}</a></h2>
-  <div class="meta"><strong>${detail(i)}</strong>${i.posts.length>1?' · '+nAccounts(i):''} · ${link(postURL(i.posts[0]),'@'+i.posts[0].user)} ${storyFor(i)?` · <a href="${article(storyFor(i))}">Read our story →</a>`:''}</div></div></div>`).join('')||'<p class="empty">'+empty+'</p>'}
+  ${sorted.slice(0,shown).map(wireRow).join('')||'<p class="empty">'+empty+'</p>'}
   ${sorted.length>shown?'<button class="more" data-act="more">Show more stories ↓</button>':''}</section>`
 }
 function postList(items){
@@ -107,7 +114,7 @@ function discussion(key){
   const item=active().find(i=>i.key===key)
   if(!item) return '<p class="empty">This discussion has left the 48-hour window. <a href="#latest">See the latest posts →</a></p>'
   const s=storyFor(item)
-  return `<div class="inside"><a class="back" href="#latest">← The X Wire</a>${label('Discussion · '+item.source)}
+  return `<div class="inside"><a class="back" href="#latest">← The X Wire</a>${label(headline(item)===item.source?'Discussion':'Discussion · '+item.source)}
   <h1>${esc(headline(item))}</h1><p class="context">${nAccounts(item)} · Latest post ${esc(time(item.latest))}</p>
   <p class="context"><strong>${detail(item)}</strong>${item.compared?' · '+item.compared+' compared over time':''}</p>
   <div class="switch">${s?`<a href="${article(s)}">Read our story →</a>`:''}${link(item.url,'Original source')}</div>
