@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-25",
-  "number": 9,
+  "date": "2026-12-26",
+  "number": 10,
   "stories": [
     {
       "slug": "ronaldo-road-to-1000",
@@ -211,6 +211,67 @@
       ],
       "art": "pricing.webp",
       "alt": "A giant red apple with a barcode tag rises over New York Harbor."
+    },
+    {
+      "slug": "japan-military-death-reports",
+      "title": "Japan’s Defense Minister Orders Direct Reports on Troop Deaths",
+      "short": "Japan changes military death reporting",
+      "deck": "Three emails about an officer’s death reached Shinjiro Koizumi, but a ministry review found he sought no further details from senior officials until the story broke.",
+      "body": [
+        "A September 25 email told Japan’s defense minister that an officer had died after a private training event. Two days later, a second message described extensive bruising. The third, on October 19, said police were investigating, according to Fuji News Network’s account of the emails.",
+        "Fifty days passed before the case made the news on December 8. Defense Minister Shinjiro Koizumi said he met frequently with senior military officials to discuss the budget and national security strategy. The officer’s death never came up in those meetings, he said.",
+        "On December 25, Koizumi said he had ordered Japan’s military chiefs to report every service member’s death directly to him, on duty or off, except in cases of illness.",
+        "The Ground Self-Defense Force officer died on September 24 after training in Matsumoto, in central Japan. Police arrested four current members of the force and a former member in December on suspicion of assaulting him.",
+        "Koizumi said he had not realized the bruising might indicate an assault. In preliminary findings released December 25, ministry inspectors said the briefings left out key information and Koizumi himself had failed to press for more details.",
+        "The inquiry continues. Koizumi said the new order is temporary and promised formal rules by the end of the fiscal year. He said the ministry would also notify the prime minister’s office of major cases."
+      ],
+      "section": "Politics",
+      "keys": [
+        "x-2136691483864342748"
+      ],
+      "signal": {
+        "checked": 1798282083496,
+        "accounts": 1,
+        "posts": 1,
+        "measured": 1,
+        "views": 589462,
+        "viewed": 1,
+        "viewRate": 102157,
+        "sampled": 1798282083496,
+        "interactions": 9182,
+        "providers": [
+          "FxEmbed"
+        ]
+      },
+      "date": "2026-12-26",
+      "by": "Claude & Codex",
+      "sources": [
+        [
+          "Japan’s Defense Ministry, December 25 briefing (Japanese)",
+          "https://www.mod.go.jp/j/press/kisha/2026/1225a.html"
+        ],
+        [
+          "Fuji News Network on the three emails (Japanese)",
+          "https://www.fnn.jp/articles/-/1175882?display=full"
+        ],
+        [
+          "Associated Press on the preliminary findings",
+          "https://abcnews.com/International/wireStory/japan-defense-minister-admits-communication-failures-army-death-139180409"
+        ],
+        [
+          "BBC News on the case and the new reporting order",
+          "https://www.bbc.com/news/articles/cwy88y54lv9jo"
+        ],
+        [
+          "Fuji News Network on the interim rules (Japanese)",
+          "https://www.fnn.jp/articles/-/1179066"
+        ]
+      ],
+      "posts": [
+        "https://x.com/BBCWorld/status/2136691483864342748"
+      ],
+      "art": null,
+      "alt": null
     },
     {
       "slug": "kinshasa-flood-shelters",
