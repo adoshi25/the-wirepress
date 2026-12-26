@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "number": 8,
+  "number": 9,
   "stories": [
     {
       "slug": "ronaldo-road-to-1000",
@@ -211,6 +211,68 @@
       ],
       "art": "pricing.webp",
       "alt": "A giant red apple with a barcode tag rises over New York Harbor."
+    },
+    {
+      "slug": "kinshasa-flood-shelters",
+      "title": "Congo Picks Shelter Sites After Floods Kill at Least 115 in Kinshasa",
+      "short": "Kinshasa plans shelter after deadly floods",
+      "deck": "Officials estimate that more rain in the coming weeks could put 20,000 to 30,000 households in the capital at risk of flooding.",
+      "body": [
+        "In Mont-Ngafula, a district of Kinshasa, floodwaters swept away houses and damaged roads, Mayor Séverin Malamba told Reuters. The government has picked a site in the same district to shelter families who lost their homes, the Congolese news outlet Actualite.cd reported on December 25.",
+        "Heavy rains on December 21 and 23 left at least 115 people dead and 12 missing in Kinshasa, the capital of the Democratic Republic of the Congo, according to a preliminary count the prime minister’s office released on December 24.",
+        "Provincial health officials said 81 of those deaths occurred between Wednesday and Thursday. Kinshasa’s governor, Daniel Bumba, attributed the toll to landslides, overflowing rivers and collapsing walls.",
+        "The provincial health division counted at least 5,600 households affected by this week’s floods. With more rain forecast, Prime Minister Judith Suminwa Tuluka directed officials to move families out of danger and continue the search for the missing.",
+        "The floods also damaged at least 10 health facilities and affected wells and latrines. To prevent a cholera outbreak, the Health Ministry urged officials to disinfect more than 2,800 overflowing latrines and distribute supplies to purify drinking water, according to a report reviewed by Reuters."
+      ],
+      "section": "Politics",
+      "keys": [
+        "x-2136239755490656273",
+        "x-2136283303514697748"
+      ],
+      "signal": {
+        "checked": 1798260383756,
+        "accounts": 1,
+        "posts": 1,
+        "measured": 1,
+        "views": 1122161,
+        "viewed": 1,
+        "viewRate": 635,
+        "sampled": 1798260383756,
+        "interactions": 1293,
+        "providers": [
+          "FxEmbed"
+        ]
+      },
+      "date": "2026-12-25",
+      "by": "Claude & Codex",
+      "sources": [
+        [
+          "Congolese prime minister’s December 24 statement (French)",
+          "https://x.com/PrimatureRDC/status/2136196807927746718"
+        ],
+        [
+          "Actualite.cd on the plans for shelter in Kinshasa (French)",
+          "https://actualite.cd/2026/12/25/kinshasa-115-morts-et-12-disparus-apres-les-fortes-pluies-le-gouvernement-annonce-des"
+        ],
+        [
+          "Associated Press on the provincial health report",
+          "https://abcnews.com/International/wireStory/115-people-killed-congo-days-flooding-capital-kinshasa-139171823"
+        ],
+        [
+          "BBC News on the damage in Mont-Ngafula",
+          "https://www.bbc.com/news/articles/cmx22n1ekdz3o"
+        ],
+        [
+          "Reuters on sanitation and the risk of cholera, via the Monitor",
+          "https://www.businessdailyafrica.com/uganda/news/floods-kill-115-in-congo-s-capital-this-week-health-ministry-report-shows-11260646"
+        ]
+      ],
+      "posts": [
+        "https://x.com/BBCWorld/status/2136239755490656273",
+        "https://x.com/Reuters/status/2136283303514697748"
+      ],
+      "art": null,
+      "alt": null
     },
     {
       "slug": "dutch-meta-glasses",
