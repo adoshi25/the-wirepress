@@ -1,7 +1,71 @@
 {
   "date": "2026-12-26",
-  "number": 10,
+  "number": 11,
   "stories": [
+    {
+      "slug": "mrbeast-billion-views",
+      "title": "What a Billion Views Brought MrBeast",
+      "short": "What a billion views brought MrBeast",
+      "deck": "The creator put the cost of his “Squid Game” video at $3.5 million. Five years later, he shared a YouTube revenue estimate of $3.7 million.",
+      "body": [
+        "MrBeast’s version of “Squid Game” drew its first 100 million views in less than four days, according to his manager at the time, Reed Duchscher. The next 900 million took about five years.",
+        "On December 26, YouTube’s public counter showed just over a billion views. Jimmy Donaldson, the creator known as MrBeast, shared a second number viewers rarely get to see. A screenshot he posted on X showed $3,700,115.55 in estimated revenue since the video went online.",
+        "The line on Donaldson’s chart shoots past $1.3 million early on, then climbs more gradually. The lifetime average for this video works out to about $3.70 per thousand views, counting even the plays without ads.",
+        "In the video, released on November 24, 2021, 456 contestants competed for a $456,000 grand prize in games inspired by the Netflix drama. Donaldson put the production budget at $3.5 million.",
+        "The roughly $200,000 difference leaves the video’s profit an open question. The mobile game Brawl Stars sponsored the contest. YouTube generally excludes outside sponsorships from its revenue per thousand views, and Donaldson’s chart gives no figure for that deal."
+      ],
+      "section": "Business",
+      "keys": [
+        "x-2136706028171641333"
+      ],
+      "signal": {
+        "checked": 1798303954261,
+        "accounts": 1,
+        "posts": 1,
+        "measured": 1,
+        "views": 2989569,
+        "viewed": 1,
+        "viewRate": 349688,
+        "sampled": 1798303954261,
+        "interactions": 37808,
+        "providers": [
+          "FxEmbed"
+        ]
+      },
+      "date": "2026-12-26",
+      "by": "Claude & Codex",
+      "sources": [
+        [
+          "MrBeast’s original video and public YouTube view count",
+          "https://www.youtube.com/watch?v=0e3GPea1Tyg"
+        ],
+        [
+          "The estimated revenue chart MrBeast shared on X",
+          "https://x.com/MrBeast/status/2136707889267867938"
+        ],
+        [
+          "Dexerto on the December 26 disclosure",
+          "https://www.dexerto.com/youtube/mrbeast-reveals-how-much-money-he-made-from-1-billion-views-on-a-single-video-3439311/"
+        ],
+        [
+          "Los Angeles Times on the production budget and contest",
+          "https://www.latimes.com/entertainment-arts/story/2021-12-09/mr-beast-youtube-squid-game-video-hit"
+        ],
+        [
+          "Tubefilter on the first 100 million views and the sponsor",
+          "https://www.tubefilter.com/2021/11/30/mrbeasts-squid-game-100-million-views-four-days/"
+        ],
+        [
+          "YouTube’s guide to revenue per thousand views",
+          "https://support.google.com/youtube/answer/9314357?hl=en"
+        ]
+      ],
+      "posts": [
+        "https://x.com/MrBeast/status/2136706028171641333"
+      ],
+      "art": "billion-views.webp",
+      "alt": "A red film projector with a white play symbol casts a beam of light that turns into a stream of gold coins."
+    },
     {
       "slug": "ronaldo-road-to-1000",
       "title": "Ronaldo Is Eight Goals From 1,000. Or Nine.",
