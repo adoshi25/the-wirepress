@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "number": 11,
+  "number": 12,
   "stories": [
     {
       "slug": "mrbeast-billion-views",
@@ -229,6 +229,66 @@
       ],
       "art": "paper-crane.webp",
       "alt": "A folded red crane rises from a gold microprocessor above a blue circuit board."
+    },
+    {
+      "slug": "garnacho-aston-villa",
+      "title": "Garnacho Wants to Leave Aston Villa in January, Emery Says",
+      "short": "Emery says Garnacho wants to leave Villa",
+      "deck": "The winger has played 34 Premier League minutes since joining Villa on loan from Chelsea in July. His last appearance came eight weeks ago.",
+      "body": [
+        "The last time Alejandro Garnacho played for Aston Villa, he came off the bench to replace John McGinn late in a 1–1 draw with Fulham on October 31.",
+        "Eight weeks later, when Villa manager Unai Emery took McGinn off in stoppage time against Leeds United, he sent on George Hemmings. Garnacho was missing from Villa’s squad for the eighth straight Premier League game.",
+        "After Saturday’s 2–0 win at Villa Park, a reporter asked Emery whether Garnacho would return to Chelsea in January. Emery said the 22-year-old Argentine winger wanted to leave Villa. He left open where Garnacho might play next.",
+        "The December 26 victory extended Villa’s unbeaten run in the league to 13 games. Garnacho has played just 34 minutes in the competition this season, according to BBC Sport and The Independent.",
+        "When Chelsea announced the season-long loan on July 23, the club said Villa would have to sign Garnacho permanently next summer if certain conditions were met. The announcement did not spell out those conditions."
+      ],
+      "section": "Sports",
+      "keys": [
+        "x-2136862951185215656"
+      ],
+      "signal": {
+        "checked": 1798325555624,
+        "accounts": 1,
+        "posts": 1,
+        "measured": 1,
+        "views": 3403098,
+        "viewed": 1,
+        "viewRate": 227954,
+        "sampled": 1798325555624,
+        "interactions": 59076,
+        "providers": [
+          "FxEmbed"
+        ]
+      },
+      "date": "2026-12-26",
+      "by": "Claude & Codex",
+      "sources": [
+        [
+          "BBC Sport on Emery’s comments and Garnacho’s playing time",
+          "https://www.bbc.com/sport/football/articles/ckx22vxv7l0xo"
+        ],
+        [
+          "The Independent on the question about a return to Chelsea",
+          "https://www.independent.co.uk/sport/football/alejandro-garnacho-aston-villa-unai-emery-b3108648.html"
+        ],
+        [
+          "Chelsea’s July 23 loan announcement",
+          "https://www.chelseafc.com/en/news/article/alejandro-garnacho-completes-loan-move"
+        ],
+        [
+          "Aston Villa’s Boxing Day match report and team sheet",
+          "https://www.avfc.co.uk/news/2026/december/26/report-villa-v-leeds/"
+        ],
+        [
+          "Aston Villa’s October 31 team sheet against Fulham",
+          "https://www.avfc.co.uk/news/2026/october/31/report-aston-villa-1-1-fulham/"
+        ]
+      ],
+      "posts": [
+        "https://x.com/FabrizioRomano/status/2136862951185215656"
+      ],
+      "art": null,
+      "alt": null
     },
     {
       "slug": "one-fair-price",
