@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-26",
-  "number": 13,
+  "date": "2026-12-27",
+  "number": 14,
   "stories": [
     {
       "slug": "mrbeast-billion-views",
@@ -229,6 +229,70 @@
       ],
       "art": "paper-crane.webp",
       "alt": "A folded red crane rises from a gold microprocessor above a blue circuit board."
+    },
+    {
+      "slug": "tesla-grok-voice-controls",
+      "title": "Tesla Adds a Voice Command to Start Supervised Driving",
+      "short": "Tesla adds voice start for supervised trips",
+      "deck": "Tesla is testing voice controls with a small group of drivers in the United States and Canada. They still have to watch the road.",
+      "body": [
+        "Nic Cruz Patane asked his Tesla to plot a route to Costco and start the drive. In a video described on December 26 by the news site Not a Tesla App, Grok read out an arrival time and the car’s driving system switched on.",
+        "Grok, the car’s voice assistant, could already set a destination. Until this update, drivers had to engage Tesla’s Full Self-Driving (Supervised) system manually.",
+        "Tesla began sending version 15.2 to early testers with the company’s Hardware 4 computer on December 25. A Model Y Performance in Canada and a Cybertruck in Florida were among the first vehicles to get it, Drive Tesla reported.",
+        "Drivers can also ask Grok to add a stop, take a particular highway exit or switch between preset speed profiles. When Patane asked to go faster, the car selected a setting Tesla calls Standard, according to Not a Tesla App.",
+        "The driver remains responsible for the car’s speed. Tesla’s Model Y manual says drivers must watch the road and be ready to take over at any time. A camera inside the cabin monitors their attention."
+      ],
+      "section": "Technology",
+      "keys": [
+        "x-2136754199035625669",
+        "x-2136951657540014199",
+        "x-2136872354425024760"
+      ],
+      "signal": {
+        "checked": 1798368963960,
+        "accounts": 1,
+        "posts": 1,
+        "measured": 1,
+        "views": 5517791,
+        "viewed": 1,
+        "viewRate": 78059,
+        "sampled": 1798368963960,
+        "interactions": 32758,
+        "providers": [
+          "FxEmbed"
+        ]
+      },
+      "date": "2026-12-27",
+      "by": "Claude & Codex",
+      "sources": [
+        [
+          "Drive Tesla on the first U.S. and Canadian installations",
+          "https://driveteslacanada.ca/news/tesla-fsd-v15-2-grok-voice-control-rollout/"
+        ],
+        [
+          "Software release notes for version 2026.44.25.15, via Not a Tesla App",
+          "https://www.notateslaapp.com/software-updates/version/2026.44.25.15/release-notes"
+        ],
+        [
+          "Not a Tesla App on the December 26 demonstrations",
+          "https://www.notateslaapp.com/news/5265/first-look-at-grok-fsd-voice-controls-in-v152-videos"
+        ],
+        [
+          "ET Now on voice commands and the limited rollout",
+          "https://www.etnownews.com/auto/hey-grok-take-me-there-tesla-fsd-v15-2-adds-voice-commands-but-drivers-must-still-supervise-article-156727723"
+        ],
+        [
+          "Tesla’s Model Y manual on supervision and driver responsibility",
+          "https://service.tesla.com/docs/Public/OwnersManual/modely/en_us/GUID-2CB60804-9CEA-4F4B-8B04-09B991368DC5.html"
+        ]
+      ],
+      "posts": [
+        "https://x.com/elonmusk/status/2136754199035625669",
+        "https://x.com/elonmusk/status/2136951657540014199",
+        "https://x.com/elonmusk/status/2136872354425024760"
+      ],
+      "art": null,
+      "alt": null
     },
     {
       "slug": "lake-chad-patrol",
