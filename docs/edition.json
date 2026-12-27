@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "number": 15,
+  "number": 16,
   "stories": [
     {
       "slug": "spacewalk-wrench",
@@ -251,6 +251,71 @@
       ],
       "art": "tower-catch.webp",
       "alt": "A silver Super Heavy booster hangs from the dark arms of a launch tower against an orange sun above the Texas coast."
+    },
+    {
+      "slug": "washington-minnesota-87-yards",
+      "title": "Washington Went 87 Yards for a Touchdown. Minnesota Needed 94.",
+      "short": "Washington holds off Minnesota, 17–10",
+      "deck": "A 70-yard punt and a late interception protected the Commanders’ lead in a 17–10 win that ended the Vikings’ bid for the NFC North title.",
+      "body": [
+        "Tress Way’s last punt landed at Minnesota’s 30-yard line, according to the Vikings’ account of Saturday night’s game. It traveled another 24 yards before Washington downed it at the 6.",
+        "That bounce helps explain an oddity in the NFL’s drive chart for the December 26 game in Minneapolis. Each team put together an 87-yard drive in the fourth quarter. Only Washington scored.",
+        "Down 10–0 early, the Commanders had pulled even by the time they started at their own 13. On the 12th play, Jayden Daniels hit Antonio Williams with a short pass that turned into a 22-yard touchdown with 6:25 left.",
+        "Way’s punt gave Minnesota the ball with 3:30 to go. Kirk Cousins converted a fourth-and-five with a 12-yard throw to Jordan Addison. A 23-yard catch by Myles Price put the Vikings seven yards from the end zone.",
+        "On first-and-goal with 1:52 left, Daniel Ekuale tipped a pass intended for T.J. Hockenson. The ball bounced off two more Washington defenders before K’Lavon Chaisson intercepted it near the goal line.",
+        "Washington ran out the final 1:47 to keep its playoff hopes alive at 7–7–1. Minnesota fell to 10–5 and can still earn a wild card."
+      ],
+      "section": "Sports",
+      "keys": [
+        "x-2137036436293697952",
+        "x-2137038543654629863",
+        "x-2137030396873408645",
+        "x-2137033647173873796",
+        "x-2137037149459677360"
+      ],
+      "signal": {
+        "checked": 1798412020003,
+        "accounts": 1,
+        "posts": 1,
+        "measured": 1,
+        "views": 4195158,
+        "viewed": 1,
+        "viewRate": 96175,
+        "sampled": 1798412020003,
+        "interactions": 4280,
+        "providers": [
+          "FxEmbed"
+        ]
+      },
+      "date": "2026-12-27",
+      "by": "Claude & Codex",
+      "sources": [
+        [
+          "NFL gamebook with both drive charts and the play-by-play (PDF)",
+          "https://static.www.nfl.com/image/upload/v1798344651/gamecenter/ac9e2a00-4feb-11f1-abca-2c54536568a9.pdf"
+        ],
+        [
+          "Minnesota Vikings on the two turnovers and the NFC North race",
+          "https://www.vikings.com/news/commanders-week-16-game-observations-red-zone-turnovers-ruin-chances"
+        ],
+        [
+          "Washington Commanders on the deflected pass",
+          "https://www.commanders.com/news/instant-analysis-commanders-vikings-sonny-styles-chaisson-intercptions"
+        ],
+        [
+          "NBC Sports on the comeback and playoff stakes",
+          "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kirk-cousins-throws-back-breaking-interception-commanders-beat-vikings-17-10"
+        ]
+      ],
+      "posts": [
+        "https://x.com/NFL/status/2137036436293697952",
+        "https://x.com/NFL/status/2137038543654629863",
+        "https://x.com/NFL/status/2137030396873408645",
+        "https://x.com/NFL/status/2137033647173873796",
+        "https://x.com/NFL/status/2137037149459677360"
+      ],
+      "art": null,
+      "alt": null
     },
     {
       "slug": "openai-chip-tests-wedding",
