@@ -1,7 +1,71 @@
 {
   "date": "2026-12-27",
-  "number": 14,
+  "number": 15,
   "stories": [
+    {
+      "slug": "spacewalk-wrench",
+      "title": "How an Allen Wrench Freed a Space Station Coolant Line",
+      "short": "Spacewalkers free a jammed coolant line",
+      "deck": "A jammed clamp stopped two astronauts from removing a 780-pound pump on Christmas Eve. On Sunday, they tried a makeshift handle.",
+      "body": [
+        "The handle on a half-inch ammonia line outside the International Space Station would not budge. So NASA astronaut Anil Menon took it off.",
+        "The station relies on two external loops that circulate ammonia to carry heat from equipment to radiators. When one loop shut down on December 21, controllers switched off some equipment to keep it from overheating. NASA said the crew was safe with the other loop working normally.",
+        "To make room for a spare pump, Menon and Canadian astronaut Joshua Kutryk spent six hours and 20 minutes outside the station on December 24. They disconnected two of the failed pump’s four fluid lines. A clamp on the third jammed, and the astronauts sent back photos to help engineers figure out how to free it.",
+        "The pair went back outside at 7:14 a.m. Eastern time on December 27. This time, Menon removed two nuts, lifted off the clamp handle and slipped an L-shaped Allen wrench into its place. He pulled up on the wrench and pressed a button to unlock the fitting, CBS News reported.",
+        "The astronauts disconnected the line and removed the pump, clearing the way for the spare. NASA footage published by CBS showed Menon riding on the end of the station’s robotic arm, the bulky module in his hands."
+      ],
+      "section": "Science",
+      "keys": [
+        "x-2137141555320287367"
+      ],
+      "signal": {
+        "checked": 1798390648840,
+        "accounts": 1,
+        "posts": 1,
+        "measured": 1,
+        "views": 1259105,
+        "viewed": 1,
+        "viewRate": 200699,
+        "sampled": 1798390648840,
+        "interactions": 3716,
+        "providers": [
+          "FxEmbed"
+        ]
+      },
+      "date": "2026-12-27",
+      "by": "Claude & Codex",
+      "sources": [
+        [
+          "NASA on the start of the December 27 spacewalk",
+          "https://www.nasa.gov/blogs/spacestation/2026/12/27/second-spacewalk-begins-to-replace-failed-pump-module/"
+        ],
+        [
+          "CBS News on the stuck fitting and removal of the pump",
+          "https://www.cbsnews.com/news/spacewalk-begins-remove-stuck-coolant-line-critical-pump-bid-to-install-replacement/"
+        ],
+        [
+          "NASA’s account of the first repair attempt",
+          "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/"
+        ],
+        [
+          "NASA on the loss of cooling and the plan for a second spacewalk",
+          "https://www.nasa.gov/blogs/spacestation/2026/12/26/nasa-go-for-us-spacewalk-103-to-replace-pump-module/"
+        ],
+        [
+          "Space.com on the jammed coolant line and the station’s power use",
+          "https://www.space.com/space-exploration/international-space-station/astronauts-on-christmas-eve-spacewalk-begin-iss-cooling-system-fix-but-are-thwarted-by-stuck-fluid-line"
+        ],
+        [
+          "NASA’s technical guide to the cooling system and pump modules (PDF)",
+          "https://www.nasa.gov/wp-content/uploads/2021/02/473486main_iss_atcs_overview.pdf"
+        ]
+      ],
+      "posts": [
+        "https://x.com/NASA/status/2137141555320287367"
+      ],
+      "art": "spacewalk-wrench.webp",
+      "alt": "A spacewalker in a white suit and gold visor works an L-shaped wrench at a hose fitting above the blue curve of Earth."
+    },
     {
       "slug": "mrbeast-billion-views",
       "title": "What a Billion Views Brought MrBeast",
