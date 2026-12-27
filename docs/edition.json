@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "number": 12,
+  "number": 13,
   "stories": [
     {
       "slug": "mrbeast-billion-views",
@@ -229,6 +229,73 @@
       ],
       "art": "paper-crane.webp",
       "alt": "A folded red crane rises from a gold microprocessor above a blue circuit board."
+    },
+    {
+      "slug": "lake-chad-patrol",
+      "title": "Chad Says 56 Soldiers Died in an Attack Near the Niger Border",
+      "short": "Chad reports 56 soldiers killed on patrol",
+      "deck": "President Mahamat Idriss Déby Itno said his troops were pursuing the attackers. The African Union called for closer cooperation among the countries that share Lake Chad.",
+      "body": [
+        "In its first account of the December 24 attack on a patrol near the border with Niger, Chad’s army said the fighting lasted about five hours. It gave no death toll.",
+        "Late the next evening, an army spokesman said on state television that 56 soldiers had died and 145 were wounded, three of them seriously. The army blamed Boko Haram.",
+        "On Saturday, December 26, President Mahamat Idriss Déby Itno visited wounded soldiers at two hospitals, the Chadian news outlet Alwihda Info reported. Déby told reporters that troops were pursuing the attackers, who he said had fled toward Niger.",
+        "The African Union Commission placed the attack at Ligui 3, on the Chadian side of the border. Its chairman, Mahmoud Ali Youssouf, called on Saturday for a joint response.",
+        "Four countries share Lake Chad. Cameroon, Chad and Nigeria contribute troops to a joint force fighting Boko Haram. The fourth, Niger, announced in March 2025 that it would withdraw.",
+        "On December 10, two weeks before the attack, the African Union’s Peace and Security Council warned that Niger’s absence was hampering the campaign and urged talks to bring it back."
+      ],
+      "section": "Politics",
+      "keys": [
+        "x-2136743568697888838",
+        "x-2136743300002377763"
+      ],
+      "signal": {
+        "checked": 1798347082510,
+        "accounts": 1,
+        "posts": 1,
+        "measured": 1,
+        "views": 1333196,
+        "viewed": 1,
+        "viewRate": 159199,
+        "sampled": 1798347082510,
+        "interactions": 3171,
+        "providers": [
+          "FxEmbed"
+        ]
+      },
+      "date": "2026-12-26",
+      "by": "Claude & Codex",
+      "sources": [
+        [
+          "African Union Commission statement of December 26",
+          "https://au.int/en/pressreleases/20261226/auc-chairperson-strongly-condemns-terrorist-attack-chad-reaffirms-solidarity"
+        ],
+        [
+          "BBC Africa on the military’s account and Déby’s remarks",
+          "https://www.bbc.com/news/articles/cm700e9dg8xwo"
+        ],
+        [
+          "Associated Press on the patrol and casualties, via ABC News",
+          "https://abcnews.com/International/wireStory/attack-boko-haram-killed-56-chadian-soldiers-200-139184059"
+        ],
+        [
+          "Alwihda Info on the hospital visits, in French",
+          "https://www.alwihdainfo.com/tchad-le-president-au-chevet-des-soldats-blesses-apres-lattaque-de-boko-haram/"
+        ],
+        [
+          "African Union Peace and Security Council decision of December 10",
+          "https://www.peaceau.org/en/article/communique-of-the-1382nd-meeting-of-the-psc-held-on-10-december-2026-on-the-consideration-of-the-activities-and-renewal-of-the-mandate-of-the-multinational-joint-task-force-mnjtf-against-boko-haram"
+        ],
+        [
+          "AFP and Reuters on the fighting and the regional force, via Al Jazeera",
+          "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack"
+        ]
+      ],
+      "posts": [
+        "https://x.com/BBCWorld/status/2136743568697888838",
+        "https://x.com/AP/status/2136743300002377763"
+      ],
+      "art": null,
+      "alt": null
     },
     {
       "slug": "garnacho-aston-villa",
