@@ -1,7 +1,80 @@
 {
-  "date": "2026-12-27",
-  "number": 16,
+  "date": "2026-12-28",
+  "number": 17,
   "stories": [
+    {
+      "slug": "havana-shipyard-strike",
+      "title": "U.S. Strikes a Naval Shipyard in Havana",
+      "short": "U.S. strikes Havana’s naval shipyard",
+      "deck": "Cuba’s president reported one injury and disputed President Trump’s claim that the site posed a threat to the United States.",
+      "body": [
+        "U.S. airstrikes hit the port of Havana before dawn on Monday, Dec. 28. As residents gathered outside a naval shipyard, Associated Press journalists saw ambulances and fire crews drive through the gates. Niurbis Maura de la Cruz, a teacher, told the AP that the blasts shook her home.",
+        "President Donald Trump said the strikes destroyed the shipyard and a military facility. In the dim light, AP journalists could see no damage from the street. How much of the shipyard was hit remained unclear.",
+        "Cuban President Miguel Díaz-Canel said the attack injured one person and damaged a facility run by a business arm of Cuba’s armed forces. He said Cuba would work to prevent further fighting.",
+        "Trump said he ordered the strikes to disable a Cuban drone and missile program. He said Cuba used the port to build and test attack drones that could threaten the United States. Díaz-Canel denied that Cuba had acquired or developed offensive weapons to attack U.S. territory.",
+        "Photos that Trump and Defense Secretary Pete Hegseth released appeared to show drones in storage, the BBC reported. The two officials gave no details about the images. The AP said it was unclear whether Cuba had the offensive program Trump described.",
+        "The strikes followed months of U.S. pressure on Cuba’s fuel supply. On Jan. 29, Trump signed an order allowing extra tariffs on goods from countries that supply the island with oil. U.S. restrictions on oil shipments deepened an existing energy crisis, and nationwide blackouts became common, the AP reported."
+      ],
+      "section": "Politics",
+      "keys": [
+        "x-2137449081597247667",
+        "x-2137448350161010862",
+        "x-2137459569026601248",
+        "x-2137449972337709169",
+        "x-2137473154230444182",
+        "x-2137454880084132279",
+        "x-2137494726941032635"
+      ],
+      "signal": {
+        "checked": 1798457430037,
+        "accounts": 1,
+        "posts": 1,
+        "measured": 1,
+        "views": 3484368,
+        "viewed": 1,
+        "viewRate": 818401,
+        "sampled": 1798457430037,
+        "interactions": 56151,
+        "providers": [
+          "FxEmbed"
+        ]
+      },
+      "date": "2026-12-28",
+      "by": "Claude & Codex",
+      "sources": [
+        [
+          "Associated Press via KCRG · Reporting from the shipyard gates",
+          "https://www.kcrg.com/2026/12/28/trump-says-us-has-launched-strikes-cubas-drone-missile-program/"
+        ],
+        [
+          "Reuters via Army Times · Trump’s account of the strikes",
+          "https://www.armytimes.com/pentagon/2026/12/28/trump-says-us-hit-military-targets-in-cuba/"
+        ],
+        [
+          "BBC News · Díaz-Canel’s response and the injury report",
+          "https://www.bbc.co.uk/news/live/c3y0xv8jlpgwt"
+        ],
+        [
+          "BBC News · Evidence offered for the drone claim",
+          "https://www.bbc.com/news/articles/ckz66p2x3lzeo"
+        ],
+        [
+          "White House · January 29 executive order on oil suppliers",
+          "https://www.whitehouse.gov/presidential-actions/2026/01/addressing-threats-to-the-united-states-by-the-government-of-cuba/"
+        ]
+      ],
+      "posts": [
+        "https://x.com/WhiteHouse/status/2137449081597247667",
+        "https://x.com/BBCBreaking/status/2137448350161010862",
+        "https://x.com/BBCBreaking/status/2137459569026601248",
+        "https://x.com/Reuters/status/2137449972337709169",
+        "https://x.com/BBCWorld/status/2137473154230444182",
+        "https://x.com/AP/status/2137454880084132279",
+        "https://x.com/BBCBreaking/status/2137494726941032635"
+      ],
+      "art": "havana-harbor.webp",
+      "alt": "Illustration of the Cuban flag above Havana harbor at dawn, with a ship and two cranes silhouetted across the water."
+    },
     {
       "slug": "spacewalk-wrench",
       "title": "How an Allen Wrench Freed a Space Station Coolant Line",
