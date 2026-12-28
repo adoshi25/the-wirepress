@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "number": 17,
+  "number": 18,
   "stories": [
     {
       "slug": "havana-shipyard-strike",
@@ -263,6 +263,71 @@
       ],
       "art": "ronaldo-header.webp",
       "alt": "In a yellow No. 7 shirt, Cristiano Ronaldo leaps toward a ball and casts two long shadows across a green pitch."
+    },
+    {
+      "slug": "cooper-flagg-two-lobs",
+      "title": "Two Lobs From Cooper Flagg, 46 Minutes Apart",
+      "short": "Cooper Flagg’s two lobs, 46 minutes apart",
+      "deck": "In a 117–109 win over Phoenix, Flagg became the youngest player in NBA history to finish a game with at least 40 points and 15 assists.",
+      "body": [
+        "Eighteen seconds into Saturday’s game, Cooper Flagg threw a lob to Daniel Gafford for a dunk. It gave the Dallas Mavericks their first lead. With 1:29 left, the same pass to the same man gave them their last.",
+        "Those were the only two baskets Flagg set up for Gafford on Dec. 26. In between, Phoenix pulled ahead by 14 late in the third quarter.",
+        "Flagg took his last shot from the floor with 5:13 left. Dallas still trailed 107–102 with 3:47 to go. Flagg scored or assisted on all 15 Dallas points that followed.",
+        "He found Caleb Martin for a 21-foot jumper, made two free throws and, after a Devin Booker layup, went back to Martin. This time Martin was four feet farther out. His three tied the score at 109.",
+        "The lob to Gafford put Dallas up 111–109, its first lead since the second quarter. Booker missed two free throws with 1:14 left. Flagg made four, then fed Max Christie for a fast-break dunk.",
+        "Five days past his 20th birthday, Flagg finished with 41 points. His 15 assists produced six threes and nine twos, according to the NBA play-by-play. That gave him a hand in 77 of the Mavericks’ 117 points in their fourth straight win."
+      ],
+      "section": "Sports",
+      "keys": [
+        "x-2137034758945448033",
+        "x-2137046299430232183",
+        "x-2137030663232745935",
+        "x-2137017583698092534",
+        "x-2137230143462732123"
+      ],
+      "signal": {
+        "checked": 1798479323882,
+        "accounts": 1,
+        "posts": 1,
+        "measured": 1,
+        "views": 2753315,
+        "viewed": 1,
+        "viewRate": null,
+        "sampled": 1798479323882,
+        "interactions": 16225,
+        "providers": [
+          "FxEmbed"
+        ]
+      },
+      "date": "2026-12-28",
+      "by": "Claude & Codex",
+      "sources": [
+        [
+          "NBA · Official game book and play-by-play, pages 9 and 16 (PDF)",
+          "https://statsdmz.nba.com/pdfs/20261226/20261226_PHXDAL_book.pdf"
+        ],
+        [
+          "Associated Press via CBS Sports · Dallas rallies from 14 down",
+          "https://www.cbssports.com/nba/news/cooper-flagg-powers-mavericks-comeback-win-over-suns-with-41-points/"
+        ],
+        [
+          "NBA · Flagg’s age record",
+          "https://www.nba.com/news/cooper-flagg-40-points-15-assists"
+        ],
+        [
+          "NBA Starting 5 · The scoring breakdown",
+          "https://www.nba.com/news/starting-5-december-27-2026"
+        ]
+      ],
+      "posts": [
+        "https://x.com/NBA/status/2137034758945448033",
+        "https://x.com/NBA/status/2137046299430232183",
+        "https://x.com/NBA/status/2137030663232745935",
+        "https://x.com/NBA/status/2137017583698092534",
+        "https://x.com/NBA/status/2137230143462732123"
+      ],
+      "art": null,
+      "alt": null
     },
     {
       "slug": "starship-two-catches",
