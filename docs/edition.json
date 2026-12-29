@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "number": 21,
+  "number": 22,
   "stories": [
     {
       "slug": "spacex-shares-trump-accounts",
@@ -262,6 +262,59 @@
       ],
       "art": "billion-views.webp",
       "alt": "A red film projector with a white play symbol casts a beam of light that turns into a stream of gold coins."
+    },
+    {
+      "slug": "britain-immigration-bail-staircases",
+      "title": "Why a British Judge Ruled Differently on Two Staircases",
+      "short": "Two staircases and a missed deadline",
+      "deck": "An immigration case resurfaced on X nearly two years after the High Court found that Britain’s Home Office had missed a deadline to move a man at risk of a fall.",
+      "body": [
+        "A man with epilepsy fell down the stairs during a seizure in Huddersfield. The staircase at the center of his successful discrimination claim was in Leeds.",
+        "On Dec. 29, Elon Musk shared a post from Not the Bee attributing the man’s legal victory to the presence of stairs in government housing. By 5:44 p.m. in Britain, Musk’s post had nearly 6.6 million views.",
+        "The High Court ruled on Jan. 29, 2025. The man, identified as BLZ, had convictions for sexual offenses against children and faced a 2015 deportation order. The case concerned his housing on immigration bail. Whether he could stay in Britain was a separate question.",
+        "The Home Office moved BLZ out of the Huddersfield house 23 days after his fall on Aug. 28, 2023. Mr Justice Fordham found that the department had acted lawfully in response to that risk.",
+        "In Leeds, his new bedroom was on the ground floor. So were the kitchen and bathroom. But to reach either, he had to pass the top of the basement stairs. Social workers warned of the danger if he had another seizure there.",
+        "A court gave the Home Office until Nov. 6 to arrange other housing or justify an extension. It did neither. BLZ moved to a hotel on Dec. 22. Fordham found the delay amounted to disability discrimination. He ordered the department to publish an equality impact assessment of its bail housing program and cover 85 percent of BLZ’s legal costs, starting with £75,000."
+      ],
+      "section": "Politics",
+      "keys": [
+        "x-2137708650168992166"
+      ],
+      "signal": {
+        "checked": 1798566275098,
+        "accounts": 1,
+        "posts": 1,
+        "measured": 1,
+        "views": 6593585,
+        "viewed": 1,
+        "viewRate": 240575,
+        "sampled": 1798566275098,
+        "interactions": 62744,
+        "providers": [
+          "FxEmbed"
+        ]
+      },
+      "date": "2026-12-29",
+      "by": "Claude & Codex",
+      "sources": [
+        [
+          "High Court · The two staircases and the order, paragraphs 83–90",
+          "https://caselaw.nationalarchives.gov.uk/ewhc/admin/2025/153"
+        ],
+        [
+          "Local Government Lawyer · The ruling and the wider orders",
+          "https://www.localgovernmentlawyer.co.uk/housing-law/397-housing-news/59896-foreign-national-offender-claimant-wins-legal-challenge-against-home-office-over-accommodation-but-fails-in-parallel-claim-against-council"
+        ],
+        [
+          "UKNIP · The moves and the £75,000 payment order",
+          "https://uknip.co.uk/news/uk/uk-news/home-office-discrimination-case-blz-legal-costs/"
+        ]
+      ],
+      "posts": [
+        "https://x.com/elonmusk/status/2137708650168992166"
+      ],
+      "art": null,
+      "alt": null
     },
     {
       "slug": "ronaldo-road-to-1000",
