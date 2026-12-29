@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "number": 19,
+  "number": 20,
   "stories": [
     {
       "slug": "havana-shipyard-strike",
@@ -263,6 +263,78 @@
       ],
       "art": "ronaldo-header.webp",
       "alt": "In a yellow No. 7 shirt, Cristiano Ronaldo leaps toward a ball and casts two long shadows across a green pitch."
+    },
+    {
+      "slug": "sheikh-hasina-bangladesh-border",
+      "title": "Bangladesh Sought Sheikh Hasina’s Extradition, Then Turned Her Away",
+      "short": "Sheikh Hasina turns back at the border",
+      "deck": "The former prime minister tried to cross the border from India voluntarily, but Dhaka says it will take her back only in custody.",
+      "body": [
+        "Sheikh Hasina stepped out of a golf cart on Monday, Dec. 28, and walked toward Bangladesh. As a crowd approached from the other side of the border, Indian security officers escorted her back, a Bangladeshi border commander told Reuters.",
+        "At Petrapole in India’s West Bengal state, across from the Bangladeshi town of Benapole, Hasina told reporters that Bangladesh had locked the gate. She said she would try again. It was her first public appearance since a student-led uprising forced her into exile in August 2024.",
+        "At least seven people died in clashes involving Hasina’s supporters near Gopalganj in southwestern Bangladesh on Monday, police and hospital officials told Reuters.",
+        "Bangladesh has repeatedly asked India to extradite Hasina. Prime Minister Tarique Rahman’s government insists on a formal handover under the two countries’ treaty, according to The Associated Press and The Indian Express.",
+        "Hasina faces a death sentence in Bangladesh. On Nov. 17, 2025, a tribunal convicted her in absentia of crimes against humanity over her government’s crackdown on protesters in 2024. She denies the charges.",
+        "Indian government sources told The Indian Express that Hasina wrote to India’s foreign secretary on Dec. 24 proposing a voluntary return. They said New Delhi passed her request to Dhaka that day."
+      ],
+      "section": "Politics",
+      "keys": [
+        "x-2137443040310497629",
+        "x-2137701217463660801",
+        "x-2137504290864312680",
+        "x-2137470279542866392"
+      ],
+      "signal": {
+        "checked": 1798522897438,
+        "accounts": 1,
+        "posts": 1,
+        "measured": 1,
+        "views": 1456209,
+        "viewed": 1,
+        "viewRate": 25598,
+        "sampled": 1798522897438,
+        "interactions": 436,
+        "providers": [
+          "FxEmbed"
+        ]
+      },
+      "date": "2026-12-28",
+      "by": "Claude & Codex",
+      "sources": [
+        [
+          "The Indian Express · Accounts from Petrapole and the two governments",
+          "https://indianexpress.com/article/india/sheikh-hasina-bangladesh-border-return-india-extradition-11024768/"
+        ],
+        [
+          "Reuters via Internazionale · Border commander’s account and clashes near Gopalganj",
+          "https://www.internazionale.it/ultime-notizie-reuters/2026/12/28/hundreds-rally-near-india-border-for-hasina-s-planned-return-to-bangladesh"
+        ],
+        [
+          "Associated Press · The extradition request and Hasina’s response",
+          "https://apnews.com/article/bangladesh-sheikh-hasina-return-india-0792fda17e9416a24e32b97669751553"
+        ],
+        [
+          "BBC News · Hasina’s account at the crossing",
+          "https://www.bbc.com/news/articles/cm755z9y31plo"
+        ],
+        [
+          "UN human rights experts · November 2025 verdict, page 3 (PDF)",
+          "https://spcommreports.ohchr.org/TMResultsBase/DownLoadPublicCommunicationFile?gId=30514"
+        ]
+      ],
+      "posts": [
+        "https://x.com/BBCBreaking/status/2137443040310497629",
+        "https://x.com/BBCWorld/status/2137701217463660801",
+        "https://x.com/BBCWorld/status/2137504290864312680",
+        "https://x.com/AJEnglish/status/2137500053983973575",
+        "https://x.com/AJEnglish/status/2137499375098048514",
+        "https://x.com/AJEnglish/status/2137484954900758932",
+        "https://x.com/AJEnglish/status/2137470279542866392",
+        "https://x.com/AJEnglish/status/2137463119077421314",
+        "https://x.com/AJEnglish/status/2137457853694988289"
+      ],
+      "art": null,
+      "alt": null
     },
     {
       "slug": "harry-potter-hbo-premiere",
