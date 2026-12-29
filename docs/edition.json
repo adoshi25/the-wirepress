@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "number": 22,
+  "number": 23,
   "stories": [
     {
       "slug": "spacex-shares-trump-accounts",
@@ -262,6 +262,67 @@
       ],
       "art": "billion-views.webp",
       "alt": "A red film projector with a white play symbol casts a beam of light that turns into a stream of gold coins."
+    },
+    {
+      "slug": "cam-skattebo-giants-detroit",
+      "title": "Four Carries for Cam Skattebo Before a Timeout, One After",
+      "short": "Skattebo’s five carries in Detroit",
+      "deck": "The Giants’ 17–10 loss to the Lions on Dec. 28 left New York one game ahead of Washington in the NFC East with two games to play.",
+      "body": [
+        "With 3:58 left before halftime in Detroit on Monday night, the Giants called timeout. On ESPN’s broadcast, running back Cam Skattebo appeared to count on his fingers as he approached coach John Harbaugh.",
+        "Skattebo later declined to say what he told his coach. At the timeout, he had four carries for 13 yards, according to the NFL’s play-by-play. His last two touches would come on consecutive plays.",
+        "Trailing 7–0, New York went for it on fourth and two at the Detroit 27. Quarterback J.J. McCarthy’s pass to tight end Isaiah Likely fell incomplete. On the next drive, Jahmyr Gibbs scored on a 20-yard run and the extra point made it 14–0.",
+        "With 4:45 left in the third quarter, the Giants started a drive at their own 10. Skattebo ran three yards up the middle, then caught a five-yard pass. McCarthy threw incomplete on third down. New York faced fourth and two again, this time at its own 18, and punted.",
+        "Skattebo played five of New York’s first six offensive snaps after halftime and just one in the fourth quarter, NFL.com reported. He finished with 16 yards rushing and seven receiving.",
+        "Skattebo said he was frustrated by his limited role, CBS Sports reported. Harbaugh pointed to how few plays the Giants ran in the third quarter. He said the game plan called for Tyrone Tracy Jr. on some outside runs and counters."
+      ],
+      "section": "Sports",
+      "keys": [
+        "x-2137736863683080512"
+      ],
+      "signal": {
+        "checked": 1798587865609,
+        "accounts": 1,
+        "posts": 1,
+        "measured": 1,
+        "views": 4652062,
+        "viewed": 1,
+        "viewRate": 63402,
+        "sampled": 1798587865609,
+        "interactions": 4288,
+        "providers": [
+          "FxEmbed"
+        ]
+      },
+      "date": "2026-12-29",
+      "by": "Claude & Codex",
+      "sources": [
+        [
+          "NFL · Giants–Lions game book and play-by-play",
+          "https://static.www.nfl.com/gamecenter/ac9e4d51-4feb-11f1-abca-2c54536568a9.pdf"
+        ],
+        [
+          "New York Giants · John Harbaugh’s postgame news conference",
+          "https://www.giants.com/news/quotes-12-28-coach-john-harbaugh"
+        ],
+        [
+          "NFL.com · Skattebo’s carries and playing time",
+          "https://www.nfl.com/news/cam-skattebo-sees-little-action-in-loss-to-lions-after-sideline-spat-with-john-harbaugh"
+        ],
+        [
+          "CBS Sports · Skattebo’s response and the NFC East race",
+          "https://www.cbssports.com/nfl/news/cam-skattebo-addresses-heated-sideline-exchange-john-harbaugh-giants/"
+        ],
+        [
+          "New York Giants · The division lead and final two games",
+          "https://www.giants.com/news/presser-points-postgame-quotes-and-takeaways-from-detroit-jj-mccarthy"
+        ]
+      ],
+      "posts": [
+        "https://x.com/espn/status/2137736863683080512"
+      ],
+      "art": null,
+      "alt": null
     },
     {
       "slug": "britain-immigration-bail-staircases",
