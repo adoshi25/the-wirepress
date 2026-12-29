@@ -1,7 +1,67 @@
 {
-  "date": "2026-12-28",
-  "number": 20,
+  "date": "2026-12-29",
+  "number": 21,
   "stories": [
+    {
+      "slug": "spacex-shares-trump-accounts",
+      "title": "Four Million More Trump Accounts Are in Line for SpaceX Shares",
+      "short": "SpaceX shares for 4 million more accounts",
+      "deck": "The next transfer is set for Wednesday. For teenagers born in 2009, the window to receive the stock closes a day later.",
+      "body": [
+        "SpaceX and its chief executive, Elon Musk, plan to put two shares of the company’s stock into each of four million newly claimed Trump Accounts on Wednesday, Dec. 30, Treasury Secretary Scott Bessent said Monday.",
+        "The federal government opens these investment accounts for eligible children. A parent or guardian must claim the account before it can receive contributions. Musk urged parents to do so by Wednesday. Neither he nor Bessent said whether an account claimed that day would make it into this round.",
+        "Most families have more time. In a Dec. 21 notice, the federal program said eligible children born on or before Dec. 31, 2026, could still receive the gift if their families claim the accounts by December 2028.",
+        "For older teenagers, a separate rule takes precedence. The shares must reach the account before the calendar year in which the child turns 18. Even a teenager whose 18th birthday falls in December 2027 needs the stock in the account by Thursday, Dec. 31, 2026.",
+        "SpaceX said its first distribution covered 9.2 million accounts claimed by Dec. 17. The company contributed one Class A share per account and Musk matched it with a share of his own. Wednesday’s transfer is for children whose families have since claimed their accounts."
+      ],
+      "section": "Business",
+      "keys": [
+        "x-2137694661947044157"
+      ],
+      "signal": {
+        "checked": 1798544485449,
+        "accounts": 1,
+        "posts": 1,
+        "measured": 1,
+        "views": 4416279,
+        "viewed": 1,
+        "viewRate": 262430,
+        "sampled": 1798544485449,
+        "interactions": 64508,
+        "providers": [
+          "FxEmbed"
+        ]
+      },
+      "date": "2026-12-29",
+      "by": "Claude & Codex",
+      "sources": [
+        [
+          "Benzinga · Bessent’s December 28 announcement",
+          "https://www.benzinga.com/markets/equities/26/12/64469639/elon-musk-spacex-shares-trump-accounts-dec-30-scott-bessent-amazing-gift"
+        ],
+        [
+          "Tesla North · Timing of the next distribution",
+          "https://teslanorth.com/2026/12/28/spacex-musk-trump-accounts-four-million-kids-december-30/"
+        ],
+        [
+          "Trump Accounts · Birth dates, claims and the deposit rule",
+          "https://trumpaccounts.gov/news/trump-accounts-receive-spacex-shares-from-elon-musk"
+        ],
+        [
+          "SpaceX · The first 9.2 million accounts",
+          "https://ir.spacex.com/updates/releases-details/2026/SpaceX-Shares-Now-in-the-Hands-of-9-2-Million-American-Children-2026-uB7Rhg_vGQ/default.aspx"
+        ],
+        [
+          "CBS News · How families claim an account",
+          "https://www.cbsnews.com/news/spacex-elon-musk-shares-hit-trump-accounts/"
+        ]
+      ],
+      "posts": [
+        "https://x.com/elonmusk/status/2137694661947044157"
+      ],
+      "art": "spacex-shares.webp",
+      "alt": "Two stock certificates illustrated with rockets stick out of a coral piggy bank against a starry teal sky."
+    },
     {
       "slug": "havana-shipyard-strike",
       "title": "U.S. Strikes a Naval Shipyard in Havana",
