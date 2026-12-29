@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "number": 18,
+  "number": 19,
   "stories": [
     {
       "slug": "havana-shipyard-strike",
@@ -263,6 +263,63 @@
       ],
       "art": "ronaldo-header.webp",
       "alt": "In a yellow No. 7 shirt, Cristiano Ronaldo leaps toward a ball and casts two long shadows across a green pitch."
+    },
+    {
+      "slug": "harry-potter-hbo-premiere",
+      "title": "‘Harry Potter’ Breaks HBO’s Premiere Record by 18 Million Viewers",
+      "short": "‘Harry Potter’ sets an HBO record",
+      "deck": "Even the second episode drew a bigger three-day audience than the 2022 debut of ‘House of the Dragon,’ the previous record holder.",
+      "body": [
+        "HBO released the first two episodes of ‘Harry Potter and the Philosopher’s Stone’ together at 3 a.m. Eastern on Christmas Day. Each drew a worldwide audience of more than 40 million in its first three days, according to estimates released Monday, Dec. 28.",
+        "Skydance, HBO’s parent company, put the first episode’s audience at 46.8 million across HBO and HBO Max. That beat the previous record for a series premiere by 62.5 percent. ‘House of the Dragon’ drew 28.8 million viewers over its opening three days in 2022.",
+        "The second episode, ‘The Sorting Hat,’ drew an estimated 43.1 million, according to Variety and TheWrap. That left a gap of 3.7 million between the episodes. The figures don’t say how many people watched both.",
+        "The totals combine Nielsen’s estimates for HBO’s cable channel with Skydance’s own streaming figures for HBO Max, Variety reported.",
+        "The original films had their biggest week yet on HBO Max. Skydance said worldwide viewing of the ‘Harry Potter’ movies on the service rose 110 percent from the week before.",
+        "HBO will release the remaining six episodes one at a time on Sundays at 8 p.m. Eastern, starting Jan. 3 and ending Feb. 7."
+      ],
+      "section": "Culture",
+      "keys": [
+        "x-2137641360081760549"
+      ],
+      "signal": {
+        "checked": 1798502153663,
+        "accounts": 1,
+        "posts": 1,
+        "measured": 1,
+        "views": 1074858,
+        "viewed": 1,
+        "viewRate": 292144,
+        "sampled": 1798502153663,
+        "interactions": 24868,
+        "providers": [
+          "FxEmbed"
+        ]
+      },
+      "date": "2026-12-28",
+      "by": "Claude & Codex",
+      "sources": [
+        [
+          "Skydance · December 28 announcement and release schedule",
+          "https://www.skydance.com/news/hbos-harry-potter-breaks-records-debuts-to-468-million-global-viewers"
+        ],
+        [
+          "TheWrap · Three-day audiences for both episodes",
+          "https://www.thewrap.com/creative-content/tv-shows/harry-potter-hbo-episodes-1-2-ratings/"
+        ],
+        [
+          "Variety · How HBO and HBO Max count viewers",
+          "https://variety.com/2026/tv/news/harry-potter-hbo-premiere-ratings-1236985154/"
+        ],
+        [
+          "TVLine · The previous record and the second episode",
+          "https://www.tvline.com/2358159/harry-potter-premiere-ratings-episode-1-viewers-hbo-record/"
+        ]
+      ],
+      "posts": [
+        "https://x.com/Variety/status/2137641360081760549"
+      ],
+      "art": null,
+      "alt": null
     },
     {
       "slug": "cooper-flagg-two-lobs",
