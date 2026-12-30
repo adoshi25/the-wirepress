@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "number": 26,
+  "number": 27,
   "stories": [
     {
       "slug": "lunarlink-moon-satellites",
@@ -265,6 +265,70 @@
       ],
       "art": "spacewalk-wrench.webp",
       "alt": "A spacewalker in a white suit and gold visor works an L-shaped wrench at a hose fitting above the blue curve of Earth."
+    },
+    {
+      "slug": "chile-cuba-declaration",
+      "title": "Two Explanations for Chile’s Missing Signature on a Cuba Declaration",
+      "short": "Chile’s missing signature on Cuba",
+      "deck": "The White House cited a lack of time. Chile said it wanted the regional group to focus on fighting organized crime.",
+      "body": [
+        "Chile’s name appears just once in the White House version of a regional declaration on Cuba. A footnote below the list of signers says time ran short for Chile, the only member of the Shield of the Americas that did not sign.",
+        "In Santiago on Wednesday, Dec. 30, government spokesman Gonzalo Arenas described a deliberate choice. Chile sees the group’s mission as fighting organized crime, he said. He cited Chile’s support for settling disputes peacefully and its opposition to military action.",
+        "President Trump hosted the group at Mar-a-Lago in Florida on Tuesday, a day after U.S. forces struck the port of Havana. Trump said a naval shipyard there was linked to a Cuban drone and missile program. Cuba denied developing or acquiring weapons to attack the United States.",
+        "The two-paragraph declaration, published Wednesday, acknowledges U.S. concerns about reports of Cuban drone and missile development. It urges Havana to avoid escalating violence against its people or the group’s members. It makes no mention of the strikes.",
+        "Chile’s ambassador to Washington, Andrés Ergas, praised Trump at the dinner. Arenas said the ambassador was speaking for himself. Chile’s Foreign Ministry had instructed Ergas to avoid signing anything at odds with the country’s position, the Chilean newspaper La Tercera reported."
+      ],
+      "section": "Politics",
+      "keys": [
+        "x-2138141595257946189",
+        "x-2138359647136325954",
+        "x-2138059319652257895"
+      ],
+      "signal": {
+        "checked": 1798674248358,
+        "accounts": 1,
+        "posts": 1,
+        "measured": 1,
+        "views": 2943958,
+        "viewed": 1,
+        "viewRate": 100580,
+        "sampled": 1798674248358,
+        "interactions": 57493,
+        "providers": [
+          "FxEmbed"
+        ]
+      },
+      "date": "2026-12-30",
+      "by": "Codex",
+      "sources": [
+        [
+          "White House · The declaration and its footnote",
+          "https://www.whitehouse.gov/presidential-actions/2026/12/joint-declaration-by-the-shield-of-the-americas-on-cuba/"
+        ],
+        [
+          "La Tercera · Chile explains its decision",
+          "https://www.latercera.com/politica/noticia/el-desmarque-de-chile-de-la-declaracion-de-trump-y-paises-aliados-del-escudo-de-las-americas-tras-ataque-a-cuba/"
+        ],
+        [
+          "Radio Paulina · The government spokesman on the group’s purpose",
+          "https://radiopaulina.cl/2026/12/30/embajador-ergas-elogios-trump-titulo-personal/"
+        ],
+        [
+          "La Tercera · The instructions to Chile’s ambassador",
+          "https://www.latercera.com/politica/noticia/el-reproche-de-la-cancilleria-a-ergas-parabienes-del-embajador-a-trump-irritaron-a-la-moneda/"
+        ],
+        [
+          "United Nations · The U.S. and Cuban accounts at the Security Council",
+          "https://transcripts.un.org/en/sc/10314"
+        ]
+      ],
+      "posts": [
+        "https://x.com/WhiteHouse/status/2138141595257946189",
+        "https://x.com/WhiteHouse/status/2138359647136325954",
+        "https://x.com/WhiteHouse/status/2138059319652257895"
+      ],
+      "art": null,
+      "alt": null
     },
     {
       "slug": "santos-goalkeeper-diogenes",
