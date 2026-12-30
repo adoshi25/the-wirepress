@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "number": 25,
+  "number": 26,
   "stories": [
     {
       "slug": "lunarlink-moon-satellites",
@@ -265,6 +265,69 @@
       ],
       "art": "spacewalk-wrench.webp",
       "alt": "A spacewalker in a white suit and gold visor works an L-shaped wrench at a hose fitting above the blue curve of Earth."
+    },
+    {
+      "slug": "santos-goalkeeper-diogenes",
+      "title": "Santos Goalkeeper Diógenes Dies at 25 in Boating Accident",
+      "short": "Santos goalkeeper Diógenes dies at 25",
+      "deck": "Santos declared three days of mourning. The club plans a private wake at the stadium where Diógenes played his final match four weeks ago.",
+      "body": [
+        "Diógenes Vinicius, who finished the season as the starting goalkeeper for the Brazilian soccer club Santos, died in a boating accident off Armação dos Búzios, in Rio de Janeiro state. He was 25.",
+        "Santos confirmed his death on Wednesday, Dec. 30. The club said his mother, Vilma Maria Silva, and his 11-month-old son, Miguel Vinicius, also died, along with Miguel’s nanny, Kátia Regina Nunes.",
+        "One of two speedboats the family rented capsized near Praia dos Ossos on Tuesday evening, Globo’s sports outlet ge reported. Firefighters found the goalkeeper’s body Wednesday morning, according to Brazil’s Radioagência Nacional. Police in Búzios are investigating.",
+        "The wake for Diógenes, his mother and his son is set for Thursday at Vila Belmiro, the club’s home stadium, ge reported. Only family and invited guests will attend. A separate wake for Nunes is planned in Praia Grande.",
+        "Diógenes was 19 when he joined the Santos youth team in 2020. From his debut in October 2024, he played 20 games for the senior team, including the last 12 of this season.",
+        "In his final match, on Dec. 2 at Vila Belmiro, Diógenes made a one-handed save when Botafogo’s Vitinho shot from inside the penalty area. Santos won 4–0, earning a place in the qualifying rounds of the 2027 Copa Libertadores."
+      ],
+      "section": "Sports",
+      "keys": [
+        "x-2138251996243128399",
+        "x-2138054904534954459"
+      ],
+      "signal": {
+        "checked": 1798652706433,
+        "accounts": 1,
+        "posts": 1,
+        "measured": 1,
+        "views": 3457393,
+        "viewed": 1,
+        "viewRate": 469160,
+        "sampled": 1798652706433,
+        "interactions": 93685,
+        "providers": [
+          "FxEmbed"
+        ]
+      },
+      "date": "2026-12-30",
+      "by": "Claude & Codex",
+      "sources": [
+        [
+          "Santos FC via ge · The club’s full statement",
+          "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/30/santos-presta-homenagem-a-diogenes.ghtml"
+        ],
+        [
+          "Radioagência Nacional · The search and Diógenes’s career",
+          "https://agenciabrasil.ebc.com.br/radioagencia-nacional/geral/audio/2026-12/corpo-do-goleiro-diogenes-do-santos-e-encontrado-apos-acidente"
+        ],
+        [
+          "ge · The family’s wake at Vila Belmiro",
+          "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/30/velorio-de-diogenes-sera-na-vila-belmiro-casa-do-santos-nesta-quinta-feira.ghtml"
+        ],
+        [
+          "ge · Santos vs. Botafogo, Dec. 2",
+          "https://ge.globo.com/sp/santos-e-regiao/futebol/brasileirao-serie-a/jogo/02-12-2026/santos-botafogo.ghtml"
+        ],
+        [
+          "Esporte News Mundo · The save in his final match",
+          "https://esportenewsmundo.com.br/ultimo-jogo-diogenes-santos-botafogo-libertadores/"
+        ]
+      ],
+      "posts": [
+        "https://x.com/FabrizioRomano/status/2138251996243128399",
+        "https://x.com/FabrizioRomano/status/2138054904534954459"
+      ],
+      "art": null,
+      "alt": null
     },
     {
       "slug": "mrbeast-billion-views",
