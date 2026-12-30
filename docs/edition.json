@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "number": 23,
+  "number": 24,
   "stories": [
     {
       "slug": "spacex-shares-trump-accounts",
@@ -262,6 +262,75 @@
       ],
       "art": "billion-views.webp",
       "alt": "A red film projector with a white play symbol casts a beam of light that turns into a stream of gold coins."
+    },
+    {
+      "slug": "ronaldo-dubai-peace-appeal",
+      "title": "Ronaldo Closes His Speech in Dubai With a Plea for Peace",
+      "short": "Ronaldo’s appeal for peace in Dubai",
+      "deck": "The Portuguese forward asked world leaders to end wars, saying young people especially need a chance to live without fear.",
+      "body": [
+        "Near the end of his acceptance speech at the Globe Soccer Awards in Dubai on Monday, Dec. 28, Cristiano Ronaldo asked to make one last point. It was the one that mattered most to him, he said.",
+        "He urged world leaders to come together in 2027 to end the fighting. The audience applauded, Al Jazeera reported.",
+        "The 41-year-old forward, who plays for Al Nassr in Saudi Arabia, had just received a career award called “The Greatest.” A video tribute featured Alex Ferguson, José Mourinho, Zinédine Zidane and Carlo Ancelotti, The National reported.",
+        "Ronaldo named no particular leader or war in his appeal. Wherever he went, he said, he found people anxious and unsure what to do about the fighting. Young people in particular, he said, needed peace to enjoy their lives.",
+        "In November, the Peace Research Institute Oslo published a study of how close fighting comes to children’s homes. Researchers drew a circle with a radius of 50 kilometers, about 31 miles, around each location where the Uppsala Conflict Data Program recorded violence. Then they compared the map with population data.",
+        "The researchers estimated that 589 million children lived inside at least one of those circles in 2025. That was 23.4 percent of the world’s children, the highest share in their records dating to 1990."
+      ],
+      "section": "Sports",
+      "keys": [
+        "x-2137611207704265161",
+        "x-2137606710726459537",
+        "x-2137956596114481372",
+        "x-2137606094352736436",
+        "x-2137624879138791868"
+      ],
+      "signal": {
+        "checked": 1798610230881,
+        "accounts": 1,
+        "posts": 1,
+        "measured": 1,
+        "views": 4759310,
+        "viewed": 1,
+        "viewRate": 16470,
+        "sampled": 1798610230881,
+        "interactions": 147807,
+        "providers": [
+          "FxEmbed"
+        ]
+      },
+      "date": "2026-12-29",
+      "by": "Claude & Codex",
+      "sources": [
+        [
+          "Globe Soccer · Ronaldo’s career award",
+          "https://www.globesoccer.com/winners/cristiano-ronaldo-the-greatest-2026/"
+        ],
+        [
+          "The National · The tribute and Ronaldo’s closing remarks",
+          "https://www.thenationalnews.com/sport/football/2026/12/29/cristiano-ronaldo-delivers-anti-war-message-as-yamal-and-mbappe-honoured/"
+        ],
+        [
+          "Atlas · Transcript of the Dec. 28 appeal",
+          "https://www.atlas-news.com/internacional/m057-emiratos-arabes-llamamiento-paz_4_02260873.html"
+        ],
+        [
+          "Al Jazeera · The scope of the appeal",
+          "https://www.aljazeera.com/sports/2026/12/29/cristiano-ronaldo-plea-world-peace-stop-the-wars-united-states-cuba-trump"
+        ],
+        [
+          "Peace Research Institute Oslo · How researchers mapped conflict near children’s homes",
+          "https://www.prio.org/comments/1934"
+        ]
+      ],
+      "posts": [
+        "https://x.com/FabrizioRomano/status/2137611207704265161",
+        "https://x.com/FabrizioRomano/status/2137606710726459537",
+        "https://x.com/Reuters/status/2137956596114481372",
+        "https://x.com/FabrizioRomano/status/2137606094352736436",
+        "https://x.com/FabrizioRomano/status/2137624879138791868"
+      ],
+      "art": null,
+      "alt": null
     },
     {
       "slug": "cam-skattebo-giants-detroit",
