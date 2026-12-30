@@ -1,7 +1,74 @@
 {
-  "date": "2026-12-29",
-  "number": 24,
+  "date": "2026-12-30",
+  "number": 25,
   "stories": [
+    {
+      "slug": "lunarlink-moon-satellites",
+      "title": "SpaceX Proposes 605 Satellites to Link Earth and the Moon",
+      "short": "A 605-satellite link to the Moon",
+      "deck": "More than half of the proposed Lunarlink fleet would help crews stay in touch on the journey to the Moon and back.",
+      "body": [
+        "Near the Moon’s south pole, Earth hangs low on the horizon and sometimes slips out of sight, NASA says. A rover there could still send a picture home if it could reach a satellite with a clear view of both the rover and Earth.",
+        "On Monday, Dec. 28, SpaceX asked the Federal Communications Commission for permission to launch and operate 605 satellites for a network it calls Lunarlink.",
+        "SpaceX would put 288 satellites in orbit around the Moon to serve people and machines on the surface. The other 317 would operate in the space between Earth and the Moon, relaying signals for crews aboard Starship and other spacecraft in transit.",
+        "The network proved hard to fit on a federal form. SpaceX listed 11 types of orbits, including circular ones 300 to 1,800 kilometers above the lunar surface.",
+        "Some paths were too irregular for the database behind the agency’s standard online form, SpaceX said in a request for waivers. The company filled out the form, known as Schedule S, and used a separate technical attachment to describe the range of possible orbits.",
+        "SpaceX said it would design each satellite to last up to five years. The application gave no launch timetable or cost estimate, Reuters reported."
+      ],
+      "section": "Technology",
+      "keys": [
+        "x-2138061014746997185",
+        "x-2137941292189372851"
+      ],
+      "signal": {
+        "checked": 1798631100993,
+        "accounts": 1,
+        "posts": 1,
+        "measured": 1,
+        "views": 2279849,
+        "viewed": 1,
+        "viewRate": 111422,
+        "sampled": 1798631100993,
+        "interactions": 29982,
+        "providers": [
+          "FxEmbed"
+        ]
+      },
+      "date": "2026-12-30",
+      "by": "Claude & Codex",
+      "sources": [
+        [
+          "FCC · SpaceX’s Lunarlink application",
+          "https://fccprod.servicenowservices.com/icfs?id=ibfs_application_summary&number=SAT-LOA-20261228-00510"
+        ],
+        [
+          "SpaceX · Why the orbits need a waiver, pages 8–10 (PDF)",
+          "https://api-prod.fcc.gov/icfs-attachment/exp/api/v1/1ebb34843b2d57507491fcc964e45a84"
+        ],
+        [
+          "Reuters via The Indian Express · Satellite counts, cost and timing",
+          "https://indianexpress.com/article/technology/tech-news-technology/spacex-seeks-us-approval-for-lunarlink-satellite-network-around-moon-11026446/"
+        ],
+        [
+          "NASA · Communications near the lunar south pole",
+          "https://www.nasa.gov/moonbase-systems/"
+        ],
+        [
+          "NASA Glenn · The Earth below the horizon",
+          "https://www.nasa.gov/glenn/glenn-expertise-space-exploration/scan/lunar-surface-propagation/"
+        ],
+        [
+          "AeroTime · The Dec. 28 filing and the two groups of satellites",
+          "https://www.aerotime.aero/articles/spacex-lunarlink-moon-internet-605-satellites"
+        ]
+      ],
+      "posts": [
+        "https://x.com/elonmusk/status/2138061014746997185",
+        "https://x.com/SpaceX/status/2137941292189372851"
+      ],
+      "art": "lunarlink.webp",
+      "alt": "A dotted red line connects Earth to a gold satellite and then to a small antenna on a cratered lunar ridge."
+    },
     {
       "slug": "spacex-shares-trump-accounts",
       "title": "Four Million More Trump Accounts Are in Line for SpaceX Shares",
