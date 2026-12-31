@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "number": 30,
+  "number": 31,
   "stories": [
     {
       "slug": "tesla-shanghai-million-cars",
@@ -261,6 +261,77 @@
       ],
       "art": "havana-harbor.webp",
       "alt": "Illustration of the Cuban flag above Havana harbor at dawn, with a ship and two cranes silhouetted across the water."
+    },
+    {
+      "slug": "jj-gabriel-real-madrid",
+      "title": "Real Madrid Agrees to Sign JJ Gabriel, 16, From Manchester United",
+      "short": "JJ Gabriel heads for Real Madrid’s academy",
+      "deck": "Gabriel scored a hat trick on his UEFA Youth League debut for United. That appearance rules him out of the competition for Madrid this season.",
+      "body": [
+        "Real Madrid and Manchester United said Thursday, December 31, that they had agreed on a move for JJ Gabriel, a 16-year-old forward, to Madrid’s youth academy. United said the transfer still requires international clearance and registration.",
+        "Madrid will have to wait until next season to field Gabriel in the UEFA Youth League. The tournament allows players to represent just one club each season, and Gabriel made his debut for United in the competition on September 10 against Sabah of Azerbaijan.",
+        "Gabriel was still 15 when the teams met in Leigh, England. Just before halftime, a blocked shot from his teammate Nathaniel-Junior Brown popped up in front of him. Gabriel took it on his chest and volleyed it in to put United up 3–0.",
+        "The score held until the 85th minute, when Gabriel slipped past a defender and found the far corner. Two minutes later he ran onto a pass over the defense to complete his hat trick and seal a 5–0 win.",
+        "Gabriel joined United’s academy at 10 and scored twice on his under-18 debut at 14. Last season he scored 20 goals in 21 under-18 league games, winning the Premier League’s first under-18 player of the season award."
+      ],
+      "section": "Sports",
+      "keys": [
+        "x-2138650267809886577",
+        "x-2138683966789955906"
+      ],
+      "signal": {
+        "checked": 1798760949387,
+        "accounts": 1,
+        "posts": 1,
+        "measured": 1,
+        "views": 3743601,
+        "viewed": 1,
+        "viewRate": 147277,
+        "sampled": 1798760949387,
+        "interactions": 78181,
+        "providers": [
+          "FxEmbed"
+        ]
+      },
+      "date": "2026-12-31",
+      "by": "Claude & Codex",
+      "sources": [
+        [
+          "Real Madrid’s announcement of the academy agreement",
+          "https://www.realmadrid.com/en-US/news/club/announcements/comunicado-oficial-jj-gabriel-31-12-2026"
+        ],
+        [
+          "Manchester United on the transfer and remaining formalities",
+          "https://www.manutd.com/en/news/jj-gabriel-departs"
+        ],
+        [
+          "Associated Press on the agreement and Gabriel’s Youth League eligibility",
+          "https://www.houstonchronicle.com/sports/article/real-madrid-reaches-an-agreement-with-manchester-22604675.php"
+        ],
+        [
+          "UEFA Youth League regulations for 2026–27, article 28.06",
+          "https://documents.uefa.com/r/Regulations-of-the-UEFA-Youth-League-2026/27/Article-28-Player-eligibility-Online"
+        ],
+        [
+          "Manchester United’s match report and scoring log against Sabah",
+          "https://www.manutd.com/en/matches/men-u19s/manchester-united-v-sabah-fk-under-19-uefa-youth-league-20260910"
+        ],
+        [
+          "FourFourTwo on Gabriel’s Youth League debut at 15",
+          "https://www.fourfourtwo.com/person/player/manchester-united-academy-sensation-steals-show-with-european-hat-trick-as-historic-debut-edges-closer"
+        ],
+        [
+          "The Premier League on Gabriel’s under-18 scoring record and award",
+          "https://www.premierleague.com/en/news/4655599"
+        ]
+      ],
+      "posts": [
+        "https://x.com/FabrizioRomano/status/2138650267809886577",
+        "https://x.com/FabrizioRomano/status/2138683966789955906",
+        "https://x.com/FabrizioRomano/status/2138694256810131798"
+      ],
+      "art": null,
+      "alt": null
     },
     {
       "slug": "seyi-vibez-lagos-concert",
