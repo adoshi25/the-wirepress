@@ -1,7 +1,67 @@
 {
-  "date": "2026-12-30",
-  "number": 28,
+  "date": "2026-12-31",
+  "number": 29,
   "stories": [
+    {
+      "slug": "tesla-shanghai-million-cars",
+      "title": "Tesla’s Shanghai Plant Builds a Million Cars in a Year",
+      "short": "Tesla builds a million cars in Shanghai",
+      "deck": "Exports more than doubled in the first 11 months of 2026, overtaking Tesla’s retail sales in China.",
+      "body": [
+        "On Dec. 30, 2019, Tesla employees took delivery of the first 15 Model 3 sedans built in Shanghai. Exactly seven years later, workers at the same factory gathered for a photograph beside the millionth car the plant had built in 2026, Xinhua reported.",
+        "Tesla said Wednesday that the Shanghai plant had built a million vehicles in a single calendar year for the first time. The factory took 32 months to build its first million. In 2026 it took 364 days.",
+        "Much of that output now heads overseas. The plant’s first export shipment, in October 2020, carried 7,000 Model 3s to Europe, according to Shanghai’s municipal government. Cars from the factory have since reached about 50 markets.",
+        "The factory exported 452,122 cars from January through November, more than double the number a year earlier. Tesla’s retail sales in China fell 16.4 percent to 444,496 over the same period, according to monthly figures from the China Passenger Car Association published by CnEVPost.",
+        "In the first 11 months of 2025, domestic sales outnumbered exports by 309,149 cars, according to a Wirepress tally. In the same stretch of 2026, exports led by 7,626."
+      ],
+      "section": "Business",
+      "keys": [
+        "x-2138318512519029139"
+      ],
+      "signal": {
+        "checked": 1798717711636,
+        "accounts": 1,
+        "posts": 1,
+        "measured": 1,
+        "views": 2217844,
+        "viewed": 1,
+        "viewRate": null,
+        "sampled": 1798717711636,
+        "interactions": 28179,
+        "providers": [
+          "FxEmbed"
+        ]
+      },
+      "date": "2026-12-31",
+      "by": "Claude & Codex",
+      "sources": [
+        [
+          "Xinhua · The Dec. 30 milestone in Shanghai",
+          "https://english.news.cn/20261231/6bdba197d5d14944b05dd45c68577abf/c.html"
+        ],
+        [
+          "CnEVPost · Monthly sales and exports from the China Passenger Car Association",
+          "https://cnevpost.com/2026/12/30/tesla-giga-shanghai-rolls-off-1-millionth-vehicle-2026/"
+        ],
+        [
+          "CarNewsChina · Annual output and the shift toward exports",
+          "https://carnewschina.com/2026/12/30/tesla-china-builds-1-million-evs-in-364-days-breaking-its-annual-production-record/"
+        ],
+        [
+          "Shanghai municipal government · The plant’s first shipment to Europe",
+          "https://english.shanghai.gov.cn/en-Latest-WhatsNew/20241001/ca8a56faa48440afaa550af841182738.html"
+        ],
+        [
+          "Electrek · The first 15 deliveries in 2019",
+          "https://electrek.co/2019/12/30/tesla-starts-made-in-china-model-3-deliveries/"
+        ]
+      ],
+      "posts": [
+        "https://x.com/elonmusk/status/2138318512519029139"
+      ],
+      "art": "shanghai-million.webp",
+      "alt": "A single red sedan stands among rows of white cars waiting beside a ship with its ramp down in Shanghai."
+    },
     {
       "slug": "lunarlink-moon-satellites",
       "title": "SpaceX Proposes 605 Satellites to Link Earth and the Moon",
