@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "number": 29,
+  "number": 30,
   "stories": [
     {
       "slug": "tesla-shanghai-million-cars",
@@ -261,6 +261,75 @@
       ],
       "art": "havana-harbor.webp",
       "alt": "Illustration of the Cuban flag above Havana harbor at dawn, with a ship and two cranes silhouetted across the water."
+    },
+    {
+      "slug": "seyi-vibez-lagos-concert",
+      "title": "Lagos Police Release Seyi Vibez on Bail After Three Die at Concert",
+      "short": "Seyi Vibez released on bail in Lagos",
+      "deck": "Nigeria’s consumer watchdog urged fans to keep their tickets and receipts after they waited for hours for a performance that never came.",
+      "body": [
+        "Lagos police said Thursday that they had released the Nigerian singer Seyi Vibez and concert organizer Tobi Muhammed on administrative bail as they investigate three deaths at the show.",
+        "Fans gathered at Tafawa Balewa Square on Tuesday, December 29, for Swaguu Live in Concert. Seyi Vibez never took the stage. Police said a disturbance broke out around 3:30 a.m. Wednesday. Five people suffered serious injuries and were taken to Lagos Island General Hospital.",
+        "Seyi Vibez apologized to fans who waited for hours to see him. His team arrived at 11 p.m., he said in a statement reported by The Punch. By 2:30 a.m., he said, a screen and his green room were still not ready. The promoter, Mainland Block Party, offered condolences to the families and pledged to cooperate with investigators.",
+        "Police arrested Muhammed and asked the singer to come in. He reported to police headquarters in Ikeja on Wednesday evening.",
+        "Eight days before the concert, Nigeria’s Federal Competition and Consumer Protection Commission had urged promoters to tell ticket buyers both when doors would open and when the music would start.",
+        "On Thursday, the commission said it had asked Muhammed to answer questions about possible violations of consumer rights. It urged fans to keep tickets and receipts and file complaints online. It said it would seek full refunds in cases where it found that ticket buyers received none of what they paid for."
+      ],
+      "section": "Culture",
+      "keys": [
+        "x-2138243850137149493"
+      ],
+      "signal": {
+        "checked": 1798739875712,
+        "accounts": 1,
+        "posts": 1,
+        "measured": 1,
+        "views": 1391293,
+        "viewed": 1,
+        "viewRate": null,
+        "sampled": 1798739875712,
+        "interactions": 18540,
+        "providers": [
+          "FxEmbed"
+        ]
+      },
+      "date": "2026-12-31",
+      "by": "Claude & Codex",
+      "sources": [
+        [
+          "Lagos State Police Command’s December 31 bail announcement",
+          "https://x.com/LagosPoliceNG/status/2138654623825039362"
+        ],
+        [
+          "The Punch on the police investigation and the three deaths",
+          "https://punchng.com/lagos-concert-deaths-police-release-seyi-vibez-organiser-on-bail/"
+        ],
+        [
+          "P.M. News on the release of the singer and organizer",
+          "https://pmnewsnigeria.com/2026/12/31/seyi-vibez-concert-organiser-released-as-police-continue-probe-into-fatal-incident/"
+        ],
+        [
+          "The Punch on the accounts of Seyi Vibez and the promoter",
+          "https://punchng.com/lagos-vows-crackdown-after-three-die-at-music-concert/"
+        ],
+        [
+          "The consumer commission’s December 31 notice to ticket holders",
+          "https://x.com/fccpcnigeria/status/2138605866446192976"
+        ],
+        [
+          "The Punch on the separate consumer inquiry",
+          "https://punchng.com/fccpc-summons-seyi-vibez-asake-concert-organisers-over-fans-rampage/"
+        ],
+        [
+          "The commission’s December 21 warning about concert start times",
+          "https://fccpc.gov.ng/fccpc-cautions-organisers-over-lagos-concert-rip-off/"
+        ]
+      ],
+      "posts": [
+        "https://x.com/BBCWorld/status/2138243850137149493"
+      ],
+      "art": null,
+      "alt": null
     },
     {
       "slug": "spacewalk-wrench",
