@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "number": 27,
+  "number": 28,
   "stories": [
     {
       "slug": "lunarlink-moon-satellites",
@@ -265,6 +265,85 @@
       ],
       "art": "spacewalk-wrench.webp",
       "alt": "A spacewalker in a white suit and gold visor works an L-shaped wrench at a hose fitting above the blue curve of Earth."
+    },
+    {
+      "slug": "arsenal-lewis-skelly-fulham",
+      "title": "Arsenal Fans Sing for Lewis-Skelly, Left Out Again",
+      "short": "Arsenal fans sing for Lewis-Skelly",
+      "deck": "After a 2–1 win at Fulham put Arsenal six points clear of Manchester City, Mikel Arteta took responsibility for leaving the 20-year-old out.",
+      "body": [
+        "As Arsenal defended a 2–1 lead at Craven Cottage on Wednesday, Dec. 30, the visiting fans sang the name of a player who couldn’t come off the bench.",
+        "Manager Mikel Arteta had left Myles Lewis-Skelly out of the 20-man squad for the third Premier League game in a row. Lewis-Skelly last made the bench on Dec. 13 against Bournemouth, when he was an unused substitute.",
+        "Piero Hincapié and Riccardo Calafiori have shared the job at left back, one of Lewis-Skelly’s positions. Hincapié returned to the starting lineup at Fulham and turned in a cross from Noni Madueke to draw Arsenal level after Calvin Bassey’s early goal.",
+        "Before halftime, Arsenal goalkeeper David Raya launched a counterattack with a long throw. Kai Havertz squared the ball for Christos Tzolis to score the winner. Arsenal finished the year atop the league with 41 points from 18 games.",
+        "Afterward, Arteta said neither Lewis-Skelly nor Cristhian Mosquera, also left out, had done anything wrong. He said he weighed form and the options he might need from the bench against each opponent.",
+        "Arteta said Lewis-Skelly would play again. He welcomed the chants for a homegrown player and said fans should direct any criticism of the decision at him."
+      ],
+      "section": "Sports",
+      "keys": [
+        "x-2138340567360967044",
+        "x-2138401333887561751",
+        "x-2138411928686854595",
+        "x-2138385093391683935",
+        "x-2138432451768684930",
+        "x-2138385576055492703",
+        "x-2138463904636567878",
+        "x-2138399074818691391"
+      ],
+      "signal": {
+        "checked": 1798695924632,
+        "accounts": 1,
+        "posts": 1,
+        "measured": 1,
+        "views": 3291807,
+        "viewed": 1,
+        "viewRate": 52071,
+        "sampled": 1798695924632,
+        "interactions": 34415,
+        "providers": [
+          "FxEmbed"
+        ]
+      },
+      "date": "2026-12-30",
+      "by": "Claude & Codex",
+      "sources": [
+        [
+          "Irish Examiner · The chant at Craven Cottage",
+          "https://www.irishexaminer.com/sport/soccer/arid-41955832.html"
+        ],
+        [
+          "Tom Canton via AOL · Arteta’s postmatch press conference",
+          "https://www.aol.co.uk/articles/every-word-mikel-arteta-said-223009000.html"
+        ],
+        [
+          "The Independent · Lewis-Skelly’s last appearance on the bench",
+          "https://www.the-independent.com/sport/football/myles-lewis-skelly-mikel-arteta-arsenal-squad-b3110406.html"
+        ],
+        [
+          "Evening Standard via Yahoo Sports · Arsenal’s starting lineup",
+          "https://uk.sports.yahoo.com/news/arsenal-xi-vs-fulham-confirmed-130537225.html"
+        ],
+        [
+          "Premier League · How Arsenal came from behind",
+          "https://www.premierleague.com/en/news/4811134/key-talking-points-from-wednesdays-matches/"
+        ],
+        [
+          "Reuters via The Star · The goals and the standings",
+          "https://www.thestar.com.my/sport/football/2026/12/31/soccer-arsenal-go-six-points-clear-with-win-at-fulham-man-utd-on-the-rise"
+        ]
+      ],
+      "posts": [
+        "https://x.com/FabrizioRomano/status/2138340567360967044",
+        "https://x.com/FabrizioRomano/status/2138401333887561751",
+        "https://x.com/premierleague/status/2138411928686854595",
+        "https://x.com/FabrizioRomano/status/2138385093391683935",
+        "https://x.com/premierleague/status/2138432451768684930",
+        "https://x.com/premierleague/status/2138385576055492703",
+        "https://x.com/FabrizioRomano/status/2138463904636567878",
+        "https://x.com/FabrizioRomano/status/2138399074818691391"
+      ],
+      "art": null,
+      "alt": null
     },
     {
       "slug": "chile-cuba-declaration",
