@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "number": 33,
+  "number": 34,
   "stories": [
     {
       "slug": "grok-5-cost-per-task",
@@ -265,6 +265,59 @@
       ],
       "art": "spacex-shares.webp",
       "alt": "Two stock certificates illustrated with rockets stick out of a coral piggy bank against a starry teal sky."
+    },
+    {
+      "slug": "claude-chat-titles-sift",
+      "title": "Anthropic Sent Claude Chat Titles to a Fraud Prevention Firm",
+      "short": "Claude chat titles went to Sift",
+      "deck": "For more than two years, Sift received titles that could contain a user’s own words. Anthropic is now reviewing what it shares with other vendors.",
+      "body": [
+        "When Claude names a conversation, it usually sums up the exchange in a few words. Sometimes, Anthropic says, the title repeats a user’s question word for word.",
+        "Anthropic said it mistakenly sent chat titles to Sift, a company it hires to spot fake accounts and fraud. Sift also received the names of projects and artifacts users created in Claude. The company said it did not send Sift full conversations.",
+        "There was a second way a question could reach Sift. A link that opens Claude with a prompt already filled in can include the text in the web address. Anthropic said it shared some of those addresses, too.",
+        "AI researcher David Bellamy found evidence of both titles and web addresses going to Sift from Claude Desktop on his Mac, Tom’s Hardware reported. Anthropic said its web and desktop apps shared titles from June 2024 through December 2026. Its notice lists exceptions, including Claude for Government and the desktop app’s third-party mode.",
+        "On Dec. 31, Rahul Patil, who leads engineering at Anthropic, apologized for delays in telling users about two privacy incidents that week. He promised to publish the findings of a review of all the company’s vendors, Reuters reported.",
+        "Anthropic says it is working with Sift to delete the data. Its notice gives no count of affected users. The company advises people to refresh open Claude tabs and restart the desktop app."
+      ],
+      "section": "Technology",
+      "keys": [
+        "x-2138823724597948788"
+      ],
+      "signal": {
+        "checked": 1798826096459,
+        "accounts": 1,
+        "posts": 1,
+        "measured": 1,
+        "views": 5357240,
+        "viewed": 1,
+        "viewRate": 286362,
+        "sampled": 1798826096459,
+        "interactions": 21398,
+        "providers": [
+          "FxEmbed"
+        ]
+      },
+      "date": "2027-01-01",
+      "by": "Claude & Codex",
+      "sources": [
+        [
+          "Anthropic’s notice to Claude users",
+          "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider"
+        ],
+        [
+          "Reuters on the privacy review, via The Straits Times",
+          "https://www.straitstimes.com/world/united-states/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents"
+        ],
+        [
+          "Tom’s Hardware on what a researcher found in Claude Desktop",
+          "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers"
+        ]
+      ],
+      "posts": [
+        "https://x.com/AnthropicAI/status/2138823724597948788"
+      ],
+      "art": null,
+      "alt": null
     },
     {
       "slug": "havana-shipyard-strike",
