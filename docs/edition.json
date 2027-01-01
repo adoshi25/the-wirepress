@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "number": 31,
+  "number": 32,
   "stories": [
     {
       "slug": "tesla-shanghai-million-cars",
@@ -261,6 +261,69 @@
       ],
       "art": "havana-harbor.webp",
       "alt": "Illustration of the Cuban flag above Havana harbor at dawn, with a ship and two cranes silhouetted across the water."
+    },
+    {
+      "slug": "cuba-communist-control-act",
+      "title": "Trump Invokes a 1954 Law to Scrutinize Ties to Cuba’s Government",
+      "short": "Trump invokes the Communist Control Act",
+      "deck": "The presidential memorandum names no targets and leaves open what kind of connection to Havana would prompt an investigation.",
+      "body": [
+        "Three days after U.S. forces struck a naval shipyard in Havana, President Donald Trump directed the attorney general to assess whether the Communist Control Act of 1954 could apply to people and organizations involved with Cuba’s government.",
+        "In a December 31 memorandum, Trump accused Havana of trying to subvert the U.S. government. He instructed the attorney general to consult the president’s national security adviser and other officials. He also directed the attorney general to prioritize enforcement where appropriate and respect constitutional protections.",
+        "The law has rarely been used since President Dwight D. Eisenhower signed it, according to The Associated Press. Section 843 addresses knowing and willful membership in the Communist Party or certain other groups. It also requires knowledge of the group’s purpose, such as seizing power by force.",
+        "Section 844 of the U.S. Code’s Title 50 lists evidence for jurors to weigh in deciding whether someone belonged to a group or knew its aims. Examples include paying dues and preparing leaflets for the group.",
+        "Two other provisions came before a federal court after Arizona officials rejected petitions to put the Communist Party on the ballot in 1972. In 1973, the court ruled sections 841 and 842 unconstitutional, finding that Congress had singled out the party for punishment without a trial.",
+        "Nico Perrino of the free speech group FIRE argued that using the law against people for praising Cuba’s government would violate the Constitution, The Associated Press reported."
+      ],
+      "section": "Politics",
+      "keys": [
+        "x-2138786838642913289",
+        "x-2138855235678519756"
+      ],
+      "signal": {
+        "checked": 1798782803542,
+        "accounts": 1,
+        "posts": 1,
+        "measured": 1,
+        "views": 1062508,
+        "viewed": 1,
+        "viewRate": 147212,
+        "sampled": 1798782803542,
+        "interactions": 63417,
+        "providers": [
+          "FxEmbed"
+        ]
+      },
+      "date": "2026-12-31",
+      "by": "Claude & Codex",
+      "sources": [
+        [
+          "The White House’s December 31 presidential memorandum",
+          "https://www.whitehouse.gov/presidential-actions/2026/12/investigation-and-enforcement-of-the-communist-control-act-against-persons-and-organizations-involved-with-the-communist-cuban-regime/"
+        ],
+        [
+          "Reuters on the directive and its scope",
+          "https://malaysia.news.yahoo.com/trump-urges-cold-war-era-222224399.html"
+        ],
+        [
+          "Associated Press on the response from free speech advocates",
+          "https://www.seattlepi.com/news/trump-administration-probes-supporters-of-cuban-a22605228"
+        ],
+        [
+          "U.S. Code, Title 50, sections 841 through 844",
+          "https://uscode.house.gov/us/usc/t50/chapter23-subchapterIV.html"
+        ],
+        [
+          "The Arizona federal court’s 1973 opinion in Blawis v. Bolin",
+          "https://hallapproved.com/az/cases/federal/district/1973/8819874/"
+        ]
+      ],
+      "posts": [
+        "https://x.com/WhiteHouse/status/2138786838642913289",
+        "https://x.com/AJEnglish/status/2138855235678519756"
+      ],
+      "art": null,
+      "alt": null
     },
     {
       "slug": "jj-gabriel-real-madrid",
