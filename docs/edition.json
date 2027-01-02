@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "number": 34,
+  "number": 35,
   "stories": [
     {
       "slug": "grok-5-cost-per-task",
@@ -265,6 +265,79 @@
       ],
       "art": "spacex-shares.webp",
       "alt": "Two stock certificates illustrated with rockets stick out of a coral piggy bank against a starry teal sky."
+    },
+    {
+      "slug": "us-israel-resume-strikes-iran",
+      "title": "U.S. and Israel Resume Strikes on Iran",
+      "short": "U.S. and Israel resume strikes on Iran",
+      "deck": "Iran’s Revolutionary Guard said it fired missiles and drones in response. In Dubai and Abu Dhabi, a new warning came just over an hour after the all-clear.",
+      "body": [
+        "The United States and Israel resumed large-scale strikes on Iran early Saturday, Jan. 2. A CBS News reporter confirmed explosions around Tehran, and the network cited local reports of blasts in Mashhad, in the country’s northeast.",
+        "It was still Friday evening in Washington when President Trump announced the attack. He said the United States had used aircraft, missiles and drones.",
+        "Israel’s military said the first strikes targeted commanders, missile launch sites and air defenses in central and western Iran.",
+        "The attacks followed months of stalled talks over Iran’s nuclear program and the passage of ships through the Strait of Hormuz, Reuters reported. Israel said it aimed to hinder efforts to rebuild the nuclear program. Iran denies seeking a nuclear weapon.",
+        "In a statement carried by Iranian state television, the Revolutionary Guard said it had launched missiles and drones at U.S. and Israeli targets. Jordan said missiles had entered its airspace. Their destination was unclear.",
+        "In the United Arab Emirates, the Interior Ministry sent an all-clear to mobile phones at 4:34 a.m. local time after a missile alert, Gulf News reported. At 5:42 a.m., the ministry again urged people in Dubai and Abu Dhabi to take shelter."
+      ],
+      "section": "Politics",
+      "keys": [
+        "x-2139140876320321848",
+        "x-2139132704771723403",
+        "x-2139136321272602666",
+        "x-2139132876515877001",
+        "x-2139141981691367726",
+        "x-2139135342636564586",
+        "x-2139169059740774810",
+        "x-2139162255996449124",
+        "x-2139175227045126195"
+      ],
+      "signal": {
+        "checked": 1798855334262,
+        "accounts": 1,
+        "posts": 1,
+        "measured": 1,
+        "views": 2126853,
+        "viewed": 1,
+        "viewRate": null,
+        "sampled": 1798855334262,
+        "interactions": 34756,
+        "providers": [
+          "FxEmbed"
+        ]
+      },
+      "date": "2027-01-01",
+      "by": "Claude & Codex",
+      "sources": [
+        [
+          "CBS News and The Associated Press on the strikes and Iran’s response",
+          "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
+        ],
+        [
+          "The Israeli military’s statement on the joint operation",
+          "https://www.idf.il/en/mini-sites/iran-israel-war-2027/idf-us-military-launch-joint-operation-against-the-iranian-terror-regime/"
+        ],
+        [
+          "Reuters on the stalled negotiations, via VnExpress",
+          "https://e.vnexpress.net/news/news/us-israel-launch-new-airstrikes-against-iran-after-months-long-lull-in-fighting-5162737.html"
+        ],
+        [
+          "Gulf News on the warnings in Dubai and Abu Dhabi",
+          "https://gulfnews.com/uae/uae-lifts-missile-alert-situation-is-currently-safe-1.500802913"
+        ]
+      ],
+      "posts": [
+        "https://x.com/WhiteHouse/status/2139140876320321848",
+        "https://x.com/AP/status/2139132704771723403",
+        "https://x.com/BBCBreaking/status/2139136321272602666",
+        "https://x.com/BBCWorld/status/2139132876515877001",
+        "https://x.com/WSJ/status/2139141981691367726",
+        "https://x.com/business/status/2139135342636564586",
+        "https://x.com/AJEnglish/status/2139169059740774810",
+        "https://x.com/AJEnglish/status/2139162255996449124",
+        "https://x.com/AP/status/2139175227045126195"
+      ],
+      "art": null,
+      "alt": null
     },
     {
       "slug": "claude-chat-titles-sift",
