@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "number": 35,
+  "number": 36,
   "stories": [
     {
       "slug": "grok-5-cost-per-task",
@@ -265,6 +265,69 @@
       ],
       "art": "spacex-shares.webp",
       "alt": "Two stock certificates illustrated with rockets stick out of a coral piggy bank against a starry teal sky."
+    },
+    {
+      "slug": "texas-bowl-baylor-gifford-apology",
+      "title": "Baylor’s Micah Gifford Apologizes for His Role in Texas Bowl Fight",
+      "short": "Gifford apologizes after Texas Bowl fight",
+      "deck": "Baylor’s onside kick traveled four yards. The official record lists eight penalties on that one play.",
+      "body": [
+        "Baylor safety Micah Gifford apologized to Missouri’s Shaun Terry II on Friday, a day after a fight emptied both benches near the end of Missouri’s 31–28 Texas Bowl victory in Houston.",
+        "The Associated Press reported that Gifford appeared to kick Terry in the head while Terry was on the ground. In a statement published Jan. 1 by KWTX in Waco, Gifford accepted responsibility for his conduct without describing the incident.",
+        "Missouri’s Cayden Lee had a hand in two touchdowns before he fielded the kick. His 30-yard catch set up Ahmad Hardy’s first touchdown of the season in the second quarter. In the fourth, Lee caught a 17-yard touchdown pass from Matt Zollers. The extra point gave Missouri a 31–22 lead.",
+        "Baylor cut the lead to three points with 1:01 left. Lee recovered the ensuing onside kick and took a knee. Baylor’s Gavin Freeman tackled him after he was down, setting off a fight that lasted several minutes, the AP reported.",
+        "Baylor’s play-by-play lists a personal foul against Freeman and seven penalties for unsportsmanlike conduct. Four of those seven went against Missouri and three against Baylor, including one against Gifford.",
+        "Missouri coach Eli Drinkwitz apologized to Baylor after the game. Baylor athletic director Doug McNamee apologized to Missouri and the bowl organizers and said the school would review video to decide whether to discipline players further."
+      ],
+      "section": "Sports",
+      "keys": [
+        "x-2138849920224227476",
+        "x-2138811967271776359"
+      ],
+      "signal": {
+        "checked": 1798869322514,
+        "accounts": 1,
+        "posts": 1,
+        "measured": 1,
+        "views": 3068113,
+        "viewed": 1,
+        "viewRate": 18575,
+        "sampled": 1798869322514,
+        "interactions": 10476,
+        "providers": [
+          "FxEmbed"
+        ]
+      },
+      "date": "2027-01-01",
+      "by": "Claude & Codex",
+      "sources": [
+        [
+          "The Associated Press on Gifford’s apology, via the Houston Chronicle",
+          "https://www.houstonchronicle.com/sports/article/baylor-s-micah-gifford-apologizes-for-role-in-22606161.php"
+        ],
+        [
+          "KWTX on the statements from Gifford and Baylor",
+          "https://www.kwtx.com/2027/01/01/baylor-footballs-micah-gifford-apologizes-after-missouri-fight-plans-enter-transfer-portal/"
+        ],
+        [
+          "Baylor’s official Texas Bowl play-by-play",
+          "https://baylorbears.com/sports/football/stats/2026/missouri/boxscore/30242"
+        ],
+        [
+          "Missouri’s account of the game",
+          "https://mutigers.com/news/2026/12/31/matt-zollers-shines-in-mizzou-football-kinders-texas-bowl-victory-over-baylor"
+        ],
+        [
+          "The Associated Press on how the fight began, via ABC News",
+          "https://abcnews.com/Sports/wireStory/missouri-baylor-brawl-texas-bowl-leads-8-players-139295812"
+        ]
+      ],
+      "posts": [
+        "https://x.com/espn/status/2138849920224227476",
+        "https://x.com/espn/status/2138811967271776359"
+      ],
+      "art": null,
+      "alt": null
     },
     {
       "slug": "us-israel-resume-strikes-iran",
