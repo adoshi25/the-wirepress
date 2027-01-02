@@ -1,6 +1,6 @@
 {
-  "date": "2027-01-01",
-  "number": 36,
+  "date": "2027-01-02",
+  "number": 37,
   "stories": [
     {
       "slug": "grok-5-cost-per-task",
@@ -265,6 +265,67 @@
       ],
       "art": "spacex-shares.webp",
       "alt": "Two stock certificates illustrated with rockets stick out of a coral piggy bank against a starry teal sky."
+    },
+    {
+      "slug": "x-time-spent-2026",
+      "title": "Musk Says Time on X Rose 55%. How Much Did Its Audience Grow?",
+      "short": "What X’s 55% increase measures",
+      "deck": "For months, Americans spent more time on the app while its daily audience held steady, according to Sensor Tower estimates.",
+      "body": [
+        "By the end of 2026, people were spending an extra 55 million hours a day on X compared with a year earlier, according to figures Elon Musk released on Jan. 1.",
+        "Musk’s chart puts the daily total at 562.7 billion seconds, up from 363.3 billion at the end of 2025. That works out to a 55 percent jump. The previous year’s increase was just 2.7 percent.",
+        "The comparison uses the last reading of each year. X’s figure for 2026 shot up in the final days of December. An average across the full year would give those days much less weight.",
+        "The chart leaves open how much of the increase came from a larger audience. Musk gave no daily user count and did not say what qualifies as an active second. The Wirepress verified the arithmetic but could not independently verify X’s internal figures.",
+        "In the United States, estimates from the analytics firm Sensor Tower show the two measures moving apart. From July through October, time per user climbed while the daily audience held roughly steady. By late November, the average user was spending about 37 percent more time on X than at the start of January. The daily audience was up about 7 percent.",
+        "The venture firm Andreessen Horowitz, which committed $400 million to Musk’s 2022 bid for Twitter, published the analysis on Dec. 4. Its U.S. figures stop short of the December surge."
+      ],
+      "section": "Business",
+      "keys": [
+        "x-2139087627894603983"
+      ],
+      "signal": {
+        "checked": 1798899894910,
+        "accounts": 1,
+        "posts": 1,
+        "measured": 1,
+        "views": 5362406,
+        "viewed": 1,
+        "viewRate": 157314,
+        "sampled": 1798899894910,
+        "interactions": 69733,
+        "providers": [
+          "FxEmbed"
+        ]
+      },
+      "date": "2027-01-02",
+      "by": "Claude & Codex",
+      "sources": [
+        [
+          "Elon Musk’s year-end chart of daily activity on X",
+          "https://pbs.twimg.com/media/Ha-Q3BNXcAAwyFP.jpg?name=orig"
+        ],
+        [
+          "The Economic Times on Musk’s announcement",
+          "https://economictimes.indiatimes.com/tech/technology/x-ended-2026-with-record-daily-usage-says-elon-musk/articleshow/137239124.cms"
+        ],
+        [
+          "Tesla North’s transcription of the chart",
+          "https://teslanorth.com/2027/01/01/x-record-563-billion-user-seconds-2026/"
+        ],
+        [
+          "Andreessen Horowitz’s analysis of Sensor Tower data",
+          "https://www.a16z.news/p/charts-of-the-week-situation-monitoring"
+        ],
+        [
+          "TechCrunch on the investors in Musk’s Twitter bid",
+          "https://techcrunch.com/2022/05/05/sequoia-binance-and-fidelity-back-elon-musks-bid-for-twitter/"
+        ]
+      ],
+      "posts": [
+        "https://x.com/elonmusk/status/2139087627894603983"
+      ],
+      "art": null,
+      "alt": null
     },
     {
       "slug": "texas-bowl-baylor-gifford-apology",
